@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/contact.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>CONTACT | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/about-sensory.jpg">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Contact</h1>
+    <p class="hero_sub">お問い合わせ</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span>CONTACT</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec kind">
+  <div class="bg">
+    <span class="glow"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotKind" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotKind">MEL COFFEE ROASTERS ・ CONTACT ・ </textPath></text>
+    </svg>
+    <p class="deco deco_r">Contact</p>
+  </div>
+
+  <div class="inner">
+    <p class="text kind_lead">Mel Coffee Roastersでは、以下のようなご相談を承っています。<br>お問い合わせは下のフォームより、種別をお選びのうえお送りください。</p>
+
+    <div class="kind_list">
+      <label class="kind_card" for="kindGeneral">
+        <span class="num">01</span>
+        <span class="kind_en">General</span>
+        <span class="kind_ja">一般のお問い合わせ</span>
+        <span class="kind_text">商品やオンラインショップ、店舗についてのご質問はこちら。</span>
+      </label>
+      <label class="kind_card" for="kindBusiness">
+        <span class="num">02</span>
+        <span class="kind_en">Business</span>
+        <span class="kind_ja">業務用・卸のご相談</span>
+        <span class="kind_text">ホテル・レストラン・オフィス向けのコーヒー豆の卸、オリジナルブレンドのご相談。</span>
+      </label>
+      <label class="kind_card" for="kindRecruit">
+        <span class="num">03</span>
+        <span class="kind_en">Recruit</span>
+        <span class="kind_ja">採用について</span>
+        <span class="kind_text">Mel Coffee Roastersのチームメンバーとして働きたい方はこちら。</span>
+      </label>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  kind done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light entry" id="form">
+  <div class="bg">
+    <span class="glow"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotEntry" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotEntry">LET’S TALK ABOUT COFFEE ・ MEL COFFEE ・ </textPath></text>
+    </svg>
+  </div>
+
+  <div class="inner">
+    <div class="entry_head">
+      <div>
+        <h2 class="ttl">Form</h2>
+        <p class="subttl">お問い合わせフォーム</p>
+      </div>
+      <ol class="steps">
+        <li class="steps_item is-current"><span class="steps_num">1</span>入力</li>
+        <li class="steps_item"><span class="steps_num">2</span>確認</li>
+        <li class="steps_item"><span class="steps_num">3</span>完了</li>
+      </ol>
+    </div>
+    <p class="entry_req">※ は必須項目です。</p>
+
+    <form class="form" id="contactForm" action="./contact_confirm.html">
+      <p class="form_label">お問い合わせ種別&ensp;※</p>
+      <div class="form_radios">
+        <label class="form_radio"><input type="radio" id="kindGeneral" name="kind" value="一般" required><span>一般</span></label>
+        <label class="form_radio"><input type="radio" id="kindBusiness" name="kind" value="業務用・卸"><span>業務用・卸</span></label>
+        <label class="form_radio"><input type="radio" id="kindRecruit" name="kind" value="採用"><span>採用</span></label>
+        <label class="form_radio"><input type="radio" id="kindOther" name="kind" value="その他"><span>その他</span></label>
+      </div>
+
+      <label class="form_label" for="contactName">お名前&ensp;※</label>
+      <input class="form_input" type="text" id="contactName" name="name" placeholder="例）山田 太郎" autocomplete="name" required>
+
+      <label class="form_label" for="contactKana">フリガナ&ensp;※</label>
+      <input class="form_input" type="text" id="contactKana" name="kana" placeholder="例）ヤマダ タロウ" pattern="[ァ-ヶー\s]+" title="カタカナで入力してください" required>
+
+      <label class="form_label" for="contactMail">メールアドレス&ensp;※</label>
+      <input class="form_input" type="email" id="contactMail" name="email" placeholder="例）info@example.com" autocomplete="email" required>
+
+      <label class="form_label" for="contactTel">電話番号</label>
+      <input class="form_input" type="tel" id="contactTel" name="tel" placeholder="例）06-0000-0000" autocomplete="tel">
+
+      <label class="form_label" for="contactCompany">会社名・店舗名</label>
+      <input class="form_input" type="text" id="contactCompany" name="company" placeholder="業務用のお問い合わせの方" autocomplete="organization">
+
+      <label class="form_label" for="contactMessage">お問い合わせ内容&ensp;※</label>
+      <textarea class="form_input form_textarea" id="contactMessage" name="message" placeholder="お問い合わせ内容をご記入ください" required></textarea>
+
+      <label class="form_check">
+        <input type="checkbox" name="agree" required>
+        <span><a href="./privacy.html" target="_blank">プライバシーポリシー</a>に同意する</span>
+      </label>
+
+      <button type="submit" class="btn btn_dark form_next">確認画面へ&ensp;→</button>
+    </form>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  form done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec other">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner">
+    <h2 class="ttl">Other Contacts</h2>
+    <p class="subttl">その他の窓口</p>
+
+    <div class="other_list">
+      <div>
+        <h3 class="other_ttl">MEL COFFEE（COFFEE OMAKASE）</h3>
+        <p class="other_text"><a href="mailto:melcoffee.r@gmail.com">melcoffee.r@gmail.com</a><br>ご予約は<a href="./reservation.html">予約ページ</a>より承っております。</p>
+      </div>
+      <div>
+        <h3 class="other_ttl">公式LINE</h3>
+        <p class="other_text">最新ニュースやイベント情報をお届け。<br>ポイントを貯めるとドリンク1杯プレゼント。</p>
+        <a class="other_link" href="https://page.line.me/?accountId=dnj4858d" target="_blank" rel="noopener">友だち追加&ensp;↗</a>
+      </div>
+      <div>
+        <h3 class="other_ttl">Instagram</h3>
+        <p class="other_text"><a href="https://www.instagram.com/melcoffeeroasters/" target="_blank" rel="noopener">@melcoffeeroasters</a><br><a href="https://www.instagram.com/melcoffee_japan/" target="_blank" rel="noopener">@melcoffee_japan</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  other done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

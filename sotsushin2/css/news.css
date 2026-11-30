@@ -1,0 +1,635 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  news page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.hero {
+  height: 480px;
+  min-height: 0;
+
+  .hero_veil {
+    background: linear-gradient(rgba(18, 14, 13, 0.72), rgba(26, 20, 19, 0.78) 60%, #1a1413);
+  }
+
+  .hero_copy {
+    bottom: 70px;
+  }
+
+  .hero_ttl {
+    font-size: clamp(36px, 4.4vw, 56px);
+  }
+
+  .hero_sub {
+    margin-top: 3px;
+    font-size: clamp(20px, 2.2vw, 28px);
+    opacity: 0.85;
+  }
+
+  .hero_path {
+    margin: 35px 0 0 4px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.news {
+  background: linear-gradient(#1a1413, #261c1a 50%, #1a1413);
+
+  .deco_r {
+    right: 72px;
+  }
+
+  .glow {
+    top: 20px;
+    left: 500px;
+    width: 1100px;
+    height: 1100px;
+  }
+
+  .glow_sub {
+    opacity: 0.13;
+    top: 820px;
+    left: -400px;
+    width: 1000px;
+    height: 1000px;
+  }
+
+  .rotation {
+    top: 48px;
+    left: 1078px;
+    width: 344px;
+    height: 344px;
+  }
+
+  .inner {
+    padding-top: 80px;
+    padding-bottom: 120px;
+  }
+
+  .news_lead {
+    max-width: 700px;
+  }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 44px;
+  }
+
+  .tabs_input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .tabs_btn {
+    display: flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 19px;
+    border: 1px solid #ffffff;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    cursor: pointer;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+  }
+
+  .tabs_input:checked + .tabs_btn {
+    background-color: #ffffff;
+    color: #211919;
+  }
+
+  .tabs_input:focus-visible + .tabs_btn {
+    outline: 2px solid #d32d00;
+    outline-offset: 2px;
+  }
+
+  .news_list {
+    margin-top: 64px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .news_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .news_img {
+    flex: 0 0 220px;
+    height: 150px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &:hover img {
+      transform: scale(1.05);
+    }
+  }
+
+  .visual {
+    position: relative;
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: #211814;
+    text-align: center;
+    line-height: 1.4;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+  }
+
+  .visual_ttl {
+    font-size: 16.4cqw;
+    letter-spacing: 0.08em;
+  }
+
+  .visual_label {
+    color: #d32d00;
+    font-size: 8.2cqw;
+    letter-spacing: 0.2em;
+  }
+
+  .visual_sub {
+    margin-top: 0.6em;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 3.6cqw;
+    letter-spacing: 0.25em;
+  }
+
+  .news_body {
+    flex: 0 1 760px;
+    min-width: 0;
+    padding-top: 6px;
+  }
+
+  .news_meta {
+    display: flex;
+    align-items: center;
+    line-height: 1.45;
+  }
+
+  .news_date {
+    min-width: 118px;
+    color: #d32d00;
+    font-size: 14px;
+  }
+
+  .news_cat {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    opacity: 0.6;
+  }
+
+  .badge {
+    display: inline-block;
+    margin-left: 12px;
+    padding: 2px 8px;
+    background: #d32d00;
+    font-size: 10px;
+    line-height: 1.45;
+    letter-spacing: 0.15em;
+  }
+
+  .news_ttl {
+    margin-top: 12px;
+    font-weight: 400;
+    font-size: clamp(17px, 1.6vw, 20px);
+    line-height: 1.5;
+
+    a {
+
+      &:hover,
+      &:focus-visible {
+        color: #d32d00;
+      }
+    }
+  }
+
+  .news_desc {
+    margin-top: 32px;
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0.7;
+  }
+
+  .news_arrow {
+    align-self: center;
+    margin: 0 8px 0 auto;
+    font-size: 20px;
+
+    &:hover,
+    &:focus-visible {
+      transform: translateX(6px);
+    }
+  }
+
+  .news_item_lg {
+    gap: 48px;
+    padding: 40px 0;
+
+    .news_img {
+      flex-basis: 560px;
+      height: 360px;
+    }
+
+    .news_body {
+      flex-basis: 528px;
+      padding-top: 8px;
+    }
+
+    .news_meta {
+      margin-top: 11px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .news_date {
+      min-width: 110px;
+    }
+
+    .news_ttl {
+      margin-top: 20px;
+      font-size: clamp(22px, 2.2vw, 28px);
+    }
+
+    .news_desc {
+      margin-top: 24px;
+      opacity: 0.8;
+    }
+  }
+
+  .news_latest {
+    color: #d32d00;
+    font-size: 12px;
+    line-height: 1.45;
+    letter-spacing: 0.2em;
+  }
+
+  .news_more {
+    margin-top: 40px;
+    padding-left: 22px;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 64px;
+  }
+
+  .pager_btn {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 52px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+  }
+
+  button.pager_btn {
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      border-color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+  }
+
+  .pager_btn.is-current {
+    border-color: #ffffff;
+    background: #ffffff;
+    color: #211919;
+  }
+
+  .pager_prev::before,
+  .pager_next::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+  }
+
+  .pager_prev::before {
+    margin-left: 4px;
+    transform: rotate(-135deg);
+  }
+
+  .pager_next::before {
+    margin-right: 4px;
+    transform: rotate(45deg);
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  news done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.subscribe {
+  .glow {
+    opacity: 0.13;
+    top: -110px;
+    left: 700px;
+    width: 800px;
+    height: 800px;
+  }
+
+  .subscribe_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-top: 100px;
+    padding-bottom: 124px;
+  }
+
+  .subscribe_text {
+    flex: 0 1 588px;
+    min-width: 0;
+
+    .text {
+      max-width: 500px;
+      margin-top: 45px;
+    }
+  }
+
+  .subscribe_form {
+    display: flex;
+    gap: 8px;
+    margin-top: 46px;
+  }
+
+  .subscribe_input {
+    flex: 0 1 420px;
+    min-width: 0;
+    height: 56px;
+    padding: 0 20px;
+    border: 1px solid rgba(33, 25, 25, 0.25);
+    background: #ffffff;
+    font-size: 14px;
+
+    &::placeholder {
+      color: rgba(33, 25, 25, 0.4);
+    }
+
+    &:focus-visible {
+      outline: 1px solid #211919;
+    }
+  }
+
+  .subscribe_btn {
+    flex: 0 0 160px;
+    height: 56px;
+    background: #211919;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background: #d32d00;
+    }
+  }
+
+  .subscribe_card {
+    flex: 0 1 460px;
+    min-width: 0;
+    margin-top: 30px;
+    padding: 40px 40px 22px;
+    border: 1px solid rgba(33, 25, 25, 0.15);
+    background: #ffffff;
+  }
+
+  .subscribe_card_ttl {
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(33, 25, 25, 0.4);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.45;
+  }
+
+  .subscribe_card_text {
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .subscribe_card_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 48px;
+    margin-top: 35px;
+    border: 1px solid #211919;
+    font-size: 15px;
+
+    &:hover,
+    &:focus-visible {
+      background: #211919;
+      color: #ffffff;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  subscribe done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 1024px) {
+  .news .news_item_lg {
+    flex-direction: column;
+    gap: 24px;
+
+    .news_img {
+      flex: none;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 560 / 360;
+    }
+
+    .news_body {
+      flex: none;
+      width: 100%;
+    }
+  }
+
+  .subscribe .subscribe_inner {
+    flex-direction: column;
+  }
+
+  .subscribe .subscribe_text,
+  .subscribe .subscribe_card {
+    flex: none;
+    width: 100%;
+    max-width: 588px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 420px;
+
+    .hero_copy {
+      bottom: 40px;
+    }
+
+    .hero_ttl {
+      font-size: clamp(28px, 8vw, 36px);
+    }
+
+    .hero_path {
+      margin: 20px 0 0;
+    }
+  }
+
+  .news {
+    .inner {
+      padding-top: 120px;
+      padding-bottom: 80px;
+    }
+
+    .tabs {
+      margin-top: 32px;
+    }
+
+    .news_list {
+      margin-top: 40px;
+    }
+
+    .news_item {
+      gap: 16px;
+      padding: 24px 0;
+    }
+
+    .news_img {
+      flex-basis: 120px;
+      height: 82px;
+    }
+
+    .news_body {
+      padding-top: 0;
+    }
+
+    .news_date {
+      min-width: 0;
+      margin-right: 12px;
+      font-size: 13px;
+    }
+
+    .news_ttl {
+      margin-top: 6px;
+      font-size: 15px;
+    }
+
+    .news_desc {
+      display: none;
+    }
+
+    .news_arrow {
+      display: none;
+    }
+
+    .news_item_lg {
+      padding: 32px 0;
+
+      .news_desc {
+        display: block;
+      }
+
+      .news_ttl {
+        font-size: 20px;
+      }
+    }
+
+    .news_more {
+      margin-top: 28px;
+    }
+
+    .pager {
+      gap: 8px;
+      margin-top: 40px;
+    }
+
+    .pager_btn {
+      width: 38px;
+      height: 42px;
+      font-size: 15px;
+    }
+  }
+
+  .subscribe {
+    .subscribe_inner {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+
+    .subscribe_text .text {
+      margin-top: 28px;
+    }
+
+    .subscribe_form {
+      flex-direction: column;
+      margin-top: 32px;
+    }
+
+    .subscribe_input,
+    .subscribe_btn {
+      flex: none;
+      width: 100%;
+    }
+
+    .subscribe_card {
+      margin-top: 0;
+      padding: 28px 24px 24px;
+    }
+
+    .subscribe_card_ttl {
+      font-size: 20px;
+    }
+
+    .subscribe_card_btn {
+      width: 100%;
+      margin-top: 24px;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */

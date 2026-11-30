@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/news.css">
+<link rel="stylesheet" href="./css/beans.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>BEANS | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/about-shelf.jpg">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Beans</h1>
+    <p class="hero_sub">コーヒー豆のラインナップ</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span>BEANS</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+
+<section class="sec news beans">
+  <div class="bg">
+    <span class="glow"></span>
+    <span class="glow glow_sub"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotBeans" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotBeans">MEL COFFEE ・ BEANS ・ SPECIALTY COFFEE ・ </textPath></text>
+    </svg>
+    <p class="deco deco_r">Beans</p>
+  </div>
+
+  <div class="inner">
+    <p class="text news_lead">Mel Coffee Roastersに入荷したスペシャルティコーヒーです。産地・農園・品種・精製・テイストノートは、公式ニュースでのご紹介をもとにしています。日付は入荷をお知らせした日です。</p>
+
+    <div class="tabs">
+      <input class="tabs_input" type="radio" name="cat" id="cat-all" checked>
+      <label class="tabs_btn" for="cat-all">ALL</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-competition">
+      <label class="tabs_btn" for="cat-competition">COMPETITION</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-selected">
+      <label class="tabs_btn" for="cat-selected">SELECTED</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-terroir">
+      <label class="tabs_btn" for="cat-terroir">TERROIR</label>
+    </div>
+
+    <ul class="bean_list" data-pager="9">
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="./news_detail.html?id=nuguo">
+          <img class="bean_img" src="./img/news-nuguo.jpg" alt="Panama Nuguo Geisha Washed Lot 1084-N-WS">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.9.18</span></p>
+            <h2 class="bean_name">Panama Nuguo Geisha Washed Lot 1084-N-WS</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Nuguo（ガヤルド農園）</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Washed</dd></div>
+              <div class="bean_row"><dt>標高</dt><dd>1,850m以上</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>オレンジブロッサム、ユリ、レモングラス、ハチミツ</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e3%80%90%e5%be%85%e6%9c%9b%e3%81%aenuguo%e3%81%8c%e4%bb%8a%e5%b9%b4%e3%82%82%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%e3%80%91/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-nuguo-natural.jpg" alt="Panama Nuguo Geisha Natural Lot 1080-N-NF">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.9.11</span></p>
+            <h2 class="bean_name">Panama Nuguo Geisha Natural Lot 1080-N-NF</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Nuguo（ガヤルド農園）</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+              <div class="bean_row"><dt>標高</dt><dd>1,850m以上</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ラズベリー、ネクタリン、ジャスミン、みかん</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="https://mel-coffee.jp/news/panama%e3%81%ae%e5%b8%8c%e5%b0%91%e3%81%aa%e3%82%b3%e3%83%a9%e3%83%9c%e3%83%ac%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%83%bb%e3%83%ad%e3%83%83%e3%83%88%e3%81%8c%e3%81%a4%e3%81%84%e3%81%ab%e3%83%aa/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-dos-mundos.jpg" alt="Panama Dos Mundos Geisha Honey Lot 101">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.9.4</span></p>
+            <h2 class="bean_name">Panama Dos Mundos Geisha Honey Lot 101</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Dos Mundos</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Honey</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ジャスミン、ベルガモット、シトラス、マンゴー、甘い糖蜜</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="terroir">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e5%90%8d%e9%96%80%e3%83%8f%e3%83%bc%e3%83%88%e3%83%9e%e3%83%b3%e5%ae%b6%e3%81%aemi-finquita%e8%be%b2%e5%9c%92%e3%81%8b%e3%82%89%e6%96%b0%e3%81%97%e3%81%84%e3%81%8a%e8%b1%86%e3%81%ae%e3%81%94%e7%b4%b9/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-mi-finquita.jpg" alt="Panama Mi Finquita Catuai Natural">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">TERROIR</span><span class="bean_date">2026.8.28</span></p>
+            <h2 class="bean_name">Panama Mi Finquita Catuai Natural</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Mi Finquita</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Catuai</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>フローラル、シトラス、チェリー</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="terroir">
+        <a class="bean_link" href="./news_detail.html?id=los-naranjos">
+          <img class="bean_img" src="./img/news-los-naranjos.jpg" alt="Colombia Los Naranjos Sudan Rume Anaerobic Natural">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">TERROIR</span><span class="bean_date">2026.8.21</span></p>
+            <h2 class="bean_name">Colombia Los Naranjos Sudan Rume Anaerobic Natural</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>コロンビア</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Los Naranjos</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Sudan Rume</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Anaerobic Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ローズ、レッドグレープ、パパイヤ、ランブータン</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=lamastus-mina">
+          <img class="bean_img" src="./img/bean-lamastus-mina.jpg" alt="Panama Lamastus Elida Geisha Natural MINA">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.8.14</span></p>
+            <h2 class="bean_name">Panama Lamastus Elida Geisha Natural MINA</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Lamastus Elida</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>フリージア、黄桃、オレンジ、シトラス</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=altieri">
+          <img class="bean_img" src="./img/bean-altieri.jpg" alt="Panama Altieri Geisha Natural RFF5 Lot ALE">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.8.7</span></p>
+            <h2 class="bean_name">Panama Altieri Geisha Natural RFF5 Lot ALE</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Altieri</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ジャスミン、アプリコット、黄桃、ラズベリー</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=jason-los-alpes">
+          <img class="bean_img" src="./img/news-jason-los-alpes.jpg" alt="Panama Janson Los Alpes Green Tip Geisha Washed Lot26-132">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.7.31</span></p>
+            <h2 class="bean_name">Panama Janson Los Alpes Green Tip Geisha Washed Lot26-132</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Janson（Los Alpes）</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Green Tip Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Washed</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>オレンジブロッサム、みかん、オレンジ、バニラ</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=santamaria">
+          <img class="bean_img" src="./img/news-santamaria.jpg" alt="Panama Santamaria Geisha Natural">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.7.17</span></p>
+            <h2 class="bean_name">Panama Santamaria Geisha Natural</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Santamaria</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+              <div class="bean_row"><dt>標高</dt><dd>1,564m</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>アプリコット、マスカット、黄桃</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="terroir">
+        <a class="bean_link" href="./news_detail.html?id=lamastus-asd">
+          <img class="bean_img" src="./img/bean-lamastus-asd.jpg" alt="Panama Lamastus Elida Catuai Natural ASD">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">TERROIR</span><span class="bean_date">2026.7.3</span></p>
+            <h2 class="bean_name">Panama Lamastus Elida Catuai Natural ASD</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Lamastus Elida</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Catuai</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural ASD</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>オレンジ、カシス、チェリー、柿</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=janson">
+          <img class="bean_img" src="./img/news-janson.jpg" alt="Panama Janson HACSA Green Tip Geisha Natural Lot26-207">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.6.26</span></p>
+            <h2 class="bean_name">Panama Janson HACSA Green Tip Geisha Natural Lot26-207</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Janson（HACSA）</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Green Tip Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>タンジェリン、オレンジブロッサム、赤葡萄、パッションフルーツ</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=talamanca">
+          <img class="bean_img" src="./img/news-talamanca.jpg" alt="Panama Talamanca Coffee Digna Nuñez Geisha Washed">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.6.19</span></p>
+            <h2 class="bean_name">Panama Talamanca Coffee Digna Nuñez Geisha Washed</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Talamanca Coffee（Digna Nuñez）</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Washed</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ジャスミン、オレンジブロッサム、蜂蜜</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="./news_detail.html?id=kr-geisha">
+          <img class="bean_img" src="./img/news-kr-geisha.jpg" alt="Panama K&amp;R Specialty Coffee Geisha Natural SG-2548">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.6.12</span></p>
+            <h2 class="bean_name">Panama K&amp;R Specialty Coffee Geisha Natural SG-2548</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>K&amp;R Specialty Coffee</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>パッションフルーツ、ベルガモット、チェリーシロップ</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="https://mel-coffee.jp/news/lamastus-family%e3%82%88%e3%82%8a%e7%89%b9%e5%88%a5%e3%81%aalot%e3%82%92%e3%81%94%e7%b4%b9%e4%bb%8b/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-lamastus-vuelta.jpg" alt="Panama Lamastus Elida Geisha Natural VUELTA">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.6.5</span></p>
+            <h2 class="bean_name">Panama Lamastus Elida Geisha Natural VUELTA</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Lamastus Elida</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>オレンジブロッサム、パイナップル、黄桃、ダージリンティー、丸みのある口当たり</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="https://mel-coffee.jp/news/2024%e5%b9%b4-best-of-panama-6-%e3%81%ae%e3%81%8a%e8%b1%86%e3%81%ae%e3%81%94%e7%b4%b9%e4%bb%8b/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-totumas-cold.jpg" alt="Panama Totumas Geisha Natural Cold Fermented">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.5.29</span></p>
+            <h2 class="bean_name">Panama Totumas Geisha Natural Cold Fermented</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Totumas</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural Cold Fermented</dd></div>
+              <div class="bean_row"><dt>標高</dt><dd>1,800〜1,900m</dd></div>
+              <div class="bean_row"><dt>受賞</dt><dd>2023年 Best of Panama #1</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>薔薇、パッションフルーツ、白桃、丸みのある口当たり</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="competition">
+        <a class="bean_link" href="https://mel-coffee.jp/news/2024%e5%b9%b4-best-of-panama-6-%e3%81%ae%e3%81%8a%e8%b1%86%e3%81%ae%e3%81%94%e7%b4%b9%e4%bb%8b-2/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-totumas-predry.jpg" alt="Panama Totumas Geisha Natural Pre Dry Cold Fermented">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">COMPETITION</span><span class="bean_date">2026.5.27</span></p>
+            <h2 class="bean_name">Panama Totumas Geisha Natural Pre Dry Cold Fermented</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Totumas</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural Pre Dry Cold Fermented</dd></div>
+              <div class="bean_row"><dt>標高</dt><dd>1,800〜1,900m</dd></div>
+              <div class="bean_row"><dt>受賞</dt><dd>2024年 Best of Panama #6</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ジャスミン、葡萄、マンゴー、柘榴、滑らかな口当たり</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e3%80%90panama%e3%80%91coffee-beans%e3%81%ae%e3%81%94%e7%b4%b9%e4%bb%8b/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-esmeralda.jpg" alt="Panama La Esmeralda Private Collection Geisha Natural">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.5.22</span></p>
+            <h2 class="bean_name">Panama La Esmeralda Private Collection Geisha Natural</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>パナマ</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>La Esmeralda</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ジャスミン、チェリー、オレンジ</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e3%80%90%e6%96%b0%e3%81%97%e3%81%84%e3%81%8a%e8%b1%86%e3%81%8c%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%e3%80%91/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-pomarosa.jpg" alt="Peru La Pomarosa Geisha Lavado">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.5.20</span></p>
+            <h2 class="bean_name">Peru La Pomarosa Geisha Lavado</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>ペルー</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>La Pomarosa</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Geisha</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Lavado（Washed）</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>イエローピーチ、グリーンアップル、ジャスミン</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="terroir">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e6%96%b0%e3%81%97%e3%81%8f%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-thageini.jpg" alt="Kenya Thageini CM Natural Indigo">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">TERROIR</span><span class="bean_date">2026.5.17</span></p>
+            <h2 class="bean_name">Kenya Thageini CM Natural Indigo</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>ケニア</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Thageini</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>CM Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>パイナップル、ラズベリー、カシス</p>
+          </div>
+        </a>
+      </li>
+      <li class="fade" data-cat="selected">
+        <a class="bean_link" href="https://mel-coffee.jp/news/%e3%80%90selected%e3%80%91ecuador-finca-soledad-sidra-wave-natural/" target="_blank" rel="noopener">
+          <img class="bean_img" src="./img/bean-soledad.jpg" alt="Ecuador Finca Soledad Sidra Wave Natural">
+          <div class="bean_body">
+            <p class="bean_meta"><span class="bean_cat">SELECTED</span><span class="bean_date">2026.5.15</span></p>
+            <h2 class="bean_name">Ecuador Finca Soledad Sidra Wave Natural</h2>
+            <dl class="bean_spec">
+              <div class="bean_row"><dt>産地</dt><dd>エクアドル</dd></div>
+              <div class="bean_row"><dt>農園</dt><dd>Finca Soledad</dd></div>
+              <div class="bean_row"><dt>品種</dt><dd>Sidra</dd></div>
+              <div class="bean_row"><dt>精製</dt><dd>Wave Natural</dd></div>
+            </dl>
+            <p class="bean_note"><span class="bean_note_label">Taste note</span>ベルガモット、黄桃、プラム</p>
+          </div>
+        </a>
+      </li>
+    </ul>
+
+    <nav class="pager" aria-label="ページ"></nav>
+
+    <a class="btn bean_shop" href="https://melcoffee.shop/" target="_blank" rel="noopener">Online Store で豆を見る&ensp;↗</a>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  beans done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

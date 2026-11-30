@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/reservation.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>RESERVATION お客様情報 | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero hero_s">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/omakase-hero.png">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Reservation</h1>
+    <p class="hero_sub">お客様情報の入力</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span><a href="./reservation.html">RESERVATION</a><span>/</span>お客様情報</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light guest">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner">
+    <ol class="steps">
+      <li class="steps_item is-done"><span class="steps_num">✓</span>日時・人数</li>
+      <li class="steps_item is-current"><span class="steps_num">2</span>お客様情報</li>
+      <li class="steps_item"><span class="steps_num">3</span>確認</li>
+      <li class="steps_item"><span class="steps_num">4</span>完了</li>
+    </ol>
+
+    <h2 class="ttl">Guest Information</h2>
+    <p class="subttl">お客様情報</p>
+    <p class="guest_req">※ は必須項目です。</p>
+
+    <div class="guest_inner">
+      <form class="form" id="guestForm" action="./reservation_confirm.html">
+        <label class="form_label" for="guestName">お名前&ensp;※</label>
+        <input class="form_input" type="text" id="guestName" name="name" placeholder="例）山田 太郎" autocomplete="name" required>
+
+        <label class="form_label" for="guestKana">フリガナ&ensp;※</label>
+        <input class="form_input" type="text" id="guestKana" name="kana" placeholder="例）ヤマダ タロウ" pattern="[ァ-ヶー\s]+" title="カタカナで入力してください" required>
+
+        <label class="form_label" for="guestMail">メールアドレス&ensp;※</label>
+        <input class="form_input" type="email" id="guestMail" name="email" placeholder="例）info@example.com" autocomplete="email" required>
+
+        <label class="form_label" for="guestTel">電話番号&ensp;※</label>
+        <input class="form_input" type="tel" id="guestTel" name="tel" placeholder="例）090-0000-0000" autocomplete="tel" required>
+
+        <label class="form_label" for="guestAllergy">アレルギー・苦手な食材</label>
+        <textarea class="form_input form_textarea" id="guestAllergy" name="allergy" placeholder="フードペアリングのご用意に使用いたします"></textarea>
+
+        <label class="form_label" for="guestRequest">ご要望（記念日など）</label>
+        <textarea class="form_input form_textarea" id="guestRequest" name="request"></textarea>
+
+        <label class="form_check">
+          <input type="checkbox" name="agree" required>
+          <span><a href="./privacy.html" target="_blank">プライバシーポリシー</a>に同意する</span>
+        </label>
+
+        <div class="form_btns">
+          <a class="btn form_back" href="./reservation.html">戻る</a>
+          <button type="submit" class="btn btn_dark form_next">確認画面へ&ensp;→</button>
+        </div>
+      </form>
+
+      <div class="guest_side">
+        <div class="summary">
+          <div class="summary_head">
+            <p class="summary_label">ご予約内容</p>
+            <a class="summary_edit" href="./reservation.html">変更する</a>
+          </div>
+          <dl class="summary_list">
+            <div class="summary_row">
+              <dt>コース</dt>
+              <dd data-reserve="course"></dd>
+            </div>
+            <div class="summary_row">
+              <dt>日時</dt>
+              <dd data-reserve="datetime"></dd>
+            </div>
+            <div class="summary_row">
+              <dt>人数</dt>
+              <dd data-reserve="people"></dd>
+            </div>
+            <div class="summary_row">
+              <dt>店舗</dt>
+              <dd>MEL COFFEE（大阪・四ツ橋）</dd>
+            </div>
+          </dl>
+        </div>
+        <p class="guest_note">ご予約内容はまだ確定していません。<br>次の確認画面で「予約を確定する」を押すと完了します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  guest done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

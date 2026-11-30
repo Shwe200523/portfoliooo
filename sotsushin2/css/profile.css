@@ -1,0 +1,309 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  profile page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.hero {
+  height: 560px;
+  min-height: 0;
+
+  .hero_veil {
+    background: linear-gradient(rgba(18, 14, 13, 0.6), rgba(26, 20, 19, 0.7) 60%, #1a1413);
+  }
+
+  .hero_img {
+    object-position: center 25%;
+  }
+
+  .hero_copy {
+    bottom: 80px;
+  }
+
+  .hero_sub {
+    font-size: clamp(22px, 2.5vw, 32px);
+  }
+
+  .hero_path {
+    margin: 48px 0 0 4px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.founder {
+  .deco_r {
+    right: 67px;
+  }
+
+  .glow {
+    top: 140px;
+    left: 500px;
+    width: 1100px;
+    height: 1100px;
+  }
+
+  .rotation {
+    top: 700px;
+    left: -170px;
+  }
+
+  .founder_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    padding-top: 200px;
+    padding-bottom: 222px;
+  }
+
+  .founder_text {
+    flex: 0 1 540px;
+    min-width: 0;
+  }
+
+  .founder_catch {
+    font-weight: 400;
+    font-size: clamp(28px, 3.1vw, 40px);
+    line-height: 1.45;
+  }
+
+  .founder_catch + .text {
+    margin-top: 43px;
+  }
+
+  .text {
+    line-height: 2.1;
+  }
+
+  .founder_side {
+    flex: 0 1 460px;
+    min-width: 0;
+    margin-right: 28px;
+  }
+
+  .founder_img {
+    aspect-ratio: 460 / 620;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .founder_role {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    font-size: 14px;
+    line-height: 1.45;
+    letter-spacing: 0.2em;
+    opacity: 0.7;
+
+    &::before {
+      content: "";
+      width: 80px;
+      height: 1px;
+      background: #ffffff;
+    }
+  }
+
+  .founder_name {
+    margin-top: 16px;
+    font-size: clamp(22px, 2.2vw, 28px);
+    line-height: 1.45;
+  }
+
+  .founder_ja {
+    margin-top: 4px;
+    font-size: 18px;
+    line-height: 1.45;
+    opacity: 0.8;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  founder done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.career {
+  .deco_r {
+    right: 75px;
+  }
+
+  .glow {
+    opacity: 0.13;
+    top: -250px;
+    left: 700px;
+    width: 800px;
+    height: 800px;
+  }
+
+  .inner {
+    padding-top: 180px;
+    padding-bottom: 139px;
+  }
+
+  .career_list {
+    margin-top: 75px;
+    border-bottom: 1px solid rgba(33, 25, 25, 0.3);
+  }
+
+  .career_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    min-height: 110px;
+    padding: 26px 24px 20px;
+    border-top: 1px solid rgba(33, 25, 25, 0.3);
+  }
+
+  .career_year {
+    flex: 0 0 240px;
+    margin-top: 4px;
+    color: #d32d00;
+    font-size: clamp(20px, 1.9vw, 24px);
+    line-height: 1.45;
+  }
+
+  .career_body {
+    min-width: 0;
+  }
+
+  .career_ttl {
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .career_ja {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.45;
+    opacity: 0.7;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  career done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.outro {
+  text-align: center;
+
+  .glow {
+    top: -100px;
+    left: 300px;
+    width: 900px;
+    height: 900px;
+  }
+
+  .inner {
+    padding-top: 120px;
+    padding-bottom: 180px;
+  }
+
+  .lead {
+    font-size: clamp(22px, 2.5vw, 32px);
+    line-height: 1.45;
+  }
+
+  .outro_btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 40px;
+    margin-top: 54px;
+  }
+
+  .outro_btn {
+    width: 320px;
+    max-width: 100%;
+    height: 60px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  outro done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 1024px) {
+  .career .career_year {
+    flex-basis: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 100svh;
+    max-height: 640px;
+
+    .hero_path {
+      margin-top: 24px;
+      margin-left: 0;
+    }
+  }
+
+  .founder .founder_inner {
+    flex-direction: column;
+    gap: 48px;
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+
+  .founder .founder_text,
+  .founder .founder_side {
+    flex: none;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .career .inner {
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+
+  .career .career_list {
+    margin-top: 48px;
+  }
+
+  .career .career_item {
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+    padding: 20px 4px;
+  }
+
+  .career .career_year {
+    flex: none;
+    margin-top: 0;
+  }
+
+  .outro .inner {
+    padding-top: 80px;
+    padding-bottom: 96px;
+  }
+
+  .outro .outro_btns {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+  }
+
+  .outro .outro_btn {
+    height: 50px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */

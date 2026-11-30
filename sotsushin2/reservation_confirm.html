@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/reservation.css">
+<link rel="stylesheet" href="./css/animation.css">
+<link rel="stylesheet" href="./css/mail.css">
+<script src="./js/include.js"></script>
+<title>RESERVATION 確認 | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero hero_s">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/omakase-hero.png">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Reservation</h1>
+    <p class="hero_sub">ご予約内容の確認</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span><a href="./reservation.html">RESERVATION</a><span>/</span>確認</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light confirm">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner">
+    <ol class="steps">
+      <li class="steps_item is-done"><span class="steps_num">✓</span>日時・人数</li>
+      <li class="steps_item is-done"><span class="steps_num">✓</span>お客様情報</li>
+      <li class="steps_item is-current"><span class="steps_num">3</span>確認</li>
+      <li class="steps_item"><span class="steps_num">4</span>完了</li>
+    </ol>
+
+    <h2 class="ttl">Confirm</h2>
+    <p class="subttl">ご予約内容の確認</p>
+    <p class="confirm_lead">以下の内容でよろしければ「予約を確定する」を押してください。</p>
+
+    <dl class="confirm_list">
+      <div class="confirm_row">
+        <dt>コース</dt>
+        <dd data-reserve="course"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>日時</dt>
+        <dd data-reserve="datetime"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>人数</dt>
+        <dd data-reserve="people"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>店舗</dt>
+        <dd>MEL COFFEE　大阪市西区新町1-4-21</dd>
+      </div>
+    </dl>
+
+    <h3 class="confirm_group">お客様情報</h3>
+    <dl class="confirm_list confirm_list_guest">
+      <div class="confirm_row">
+        <dt>お名前</dt>
+        <dd data-reserve="name"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>メールアドレス</dt>
+        <dd data-reserve="email"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>電話番号</dt>
+        <dd data-reserve="tel"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>アレルギー・苦手な食材</dt>
+        <dd data-reserve="allergy"></dd>
+      </div>
+      <div class="confirm_row">
+        <dt>ご要望</dt>
+        <dd data-reserve="request"></dd>
+      </div>
+    </dl>
+
+    <div class="confirm_btns">
+      <a class="btn confirm_btn" href="./reservation_info.html">修正する</a>
+      <a class="btn btn_dark confirm_btn" id="reserveConfirm" href="./reservation_done.html">予約を確定する&ensp;→</a>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  confirm done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<script src="./js/mail.js"></script>
+</body>
+</html>

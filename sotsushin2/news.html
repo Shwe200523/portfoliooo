@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/news.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>NEWS | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/news-bigsale.png">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+
+  <div class="hero_copy">
+    <h1 class="hero_ttl">News</h1>
+    <p class="hero_sub">ニュース</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span>NEWS</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec news">
+  <div class="bg">
+    <span class="glow"></span>
+    <span class="glow glow_sub"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotNews" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotNews">MEL COFFEE ・ NEWS ・ COFFEE NEWS ・ </textPath></text>
+    </svg>
+    <p class="deco deco_r">News</p>
+  </div>
+
+  <div class="inner">
+    <p class="text news_lead">オンラインストアのスペシャルティコーヒーギフトや最新の商品、Mel Coffee Roastersの取り組み、生豆の買付、農園情報、焙煎、抽出スキル、センサリースキル、カッピングスキルなどをお伝えします。</p>
+
+    <div class="tabs">
+      <input class="tabs_input" type="radio" name="cat" id="cat-all" checked>
+      <label class="tabs_btn" for="cat-all">ALL</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-beans">
+      <label class="tabs_btn" for="cat-beans">NEW BEANS</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-event">
+      <label class="tabs_btn" for="cat-event">EVENT</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-store">
+      <label class="tabs_btn" for="cat-store">ONLINE STORE</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-info">
+      <label class="tabs_btn" for="cat-info">INFO</label>
+    </div>
+
+    <ul class="news_list" data-pager="8">
+      <li class="news_item news_item_lg" data-cat="info">
+        <a class="news_img" href="./news_detail.html?id=line-coupon">
+          <img src="./img/news-line-coupon.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_latest">LATEST</p>
+          <p class="news_meta">
+            <span class="news_date">2026.10.10</span>
+            <span class="news_cat">INFO</span>
+            <span class="badge">NEW</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=line-coupon">【毎月抽選！】<br>Monthly LINE友だちクーポン</a></h2>
+          <p class="news_desc">Mel Coffee Roasters Online Storeで使える特別なクーポンを、抽選で毎月3名様にプレゼント！公式LINEの友だち限定の企画です。</p>
+          <a class="more news_more" href="./news_detail.html?id=line-coupon">READ MORE</a>
+        </div>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=scaj2026">
+          <span class="visual">
+            <span class="visual_ttl">SCAJ</span>
+            <span class="visual_label">2026</span>
+            <span class="visual_sub">SPECIALTY COFFEE EVENT</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.10.4</span>
+            <span class="news_cat">EVENT</span>
+            <span class="badge">NEW</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=scaj2026">【SCAJ2026に参加します！】</a></h2>
+          <p class="news_desc">アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に、企業ブースのゲストとして参加します。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=scaj2026" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=culture-snack">
+          <img src="./img/news-culture-snack.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.9.27</span>
+            <span class="news_cat">EVENT</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=culture-snack">【CULTURE SNACKに出店いたします！】</a></h2>
+          <p class="news_desc">グラングリーン大阪にて「CULTURE SNACK」というイベントに出店いたします。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=culture-snack" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=coffee-day">
+          <img src="./img/news-coffee-day.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.9.19</span>
+            <span class="news_cat">EVENT</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=coffee-day">【International coffee day抽選イベント開催！】</a></h2>
+          <p class="news_desc">10月1日は「International coffee day」という国際的に定められたコーヒーの日。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=coffee-day" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=nuguo">
+          <img src="./img/news-nuguo.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.9.18</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=nuguo">【あのNuguoからもう一種の特別なロットが入荷！】</a></h2>
+          <p class="news_desc">Panama Nuguo Geisha Washed Lot 1084-N-WS。心地よく甘い、豊かなフローラルの余韻。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=nuguo" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=keirou">
+          <span class="visual">
+            <span class="visual_label">Online Store</span>
+            <span class="visual_ttl">GIFT</span>
+            <span class="visual_sub">RESPECT FOR THE AGED DAY</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.9.12</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=keirou">「コーヒーと贈る、敬老の日」</a></h2>
+          <p class="news_desc">9月21日(月)は敬老の日。日頃の感謝の気持ちを、コーヒーと一緒に届けてみませんか。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=keirou" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=los-naranjos">
+          <img src="./img/news-los-naranjos.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.8.21</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=los-naranjos">【新着】Los Naranjos農園から新しいお豆が届きました！</a></h2>
+          <p class="news_desc">コロンビアのLos Naranjos（ロス・ナランホス）農園から、新しいお豆が届きました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=los-naranjos" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=lamastus-mina">
+          <span class="visual">
+            <span class="visual_label">Best of Panama</span>
+            <span class="visual_ttl">LAMASTUS</span>
+            <span class="visual_sub">LOT MINA</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.8.14</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=lamastus-mina">BOP常連！「Lamastus農園」よりLot MINAのNatural Processがラインナップ！</a></h2>
+          <p class="news_desc">Best of Panamaの常連として知られるLamastus農園。そのElida Estateから、Lot MINAのナチュラルプロセスがラインナップに加わりました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=lamastus-mina" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=altieri">
+          <span class="visual">
+            <span class="visual_label">New Beans</span>
+            <span class="visual_ttl">ALTIERI</span>
+            <span class="visual_sub">PANAMA</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.8.7</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=altieri">今話題の「Altieri農園」から新しいお豆の登場です！</a></h2>
+          <p class="news_desc">いま注目を集めているパナマのAltieri（アルティエリ）農園から、新しいお豆が入荷しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=altieri" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="info">
+        <a class="news_img" href="./news_detail.html?id=kumamoto">
+          <span class="visual">
+            <span class="visual_label">Support</span>
+            <span class="visual_ttl">KUMAMOTO</span>
+            <span class="visual_sub">DONATION</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.8.6</span>
+            <span class="news_cat">INFO</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=kumamoto">令和8年熊本地震で被災された皆様に心よりお見舞い申し上げます。</a></h2>
+          <p class="news_desc">このたびの令和8年熊本地震により被災された皆様に、心よりお見舞い申し上げます。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=kumamoto" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=big-sale-3">
+          <span class="visual">
+            <span class="visual_label">Online Store</span>
+            <span class="visual_ttl">BIG SALE</span>
+            <span class="visual_sub">VOL.3</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.8.4</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=big-sale-3">【Mel BIG SALEラストを飾る第3弾！】</a></h2>
+          <p class="news_desc">一年に一度のMel BIG SALEも、いよいよ最後の第3弾です。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=big-sale-3" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=jason-los-alpes">
+          <img src="./img/news-jason-los-alpes.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.31</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=jason-los-alpes">Jason農園のLos Alpes区画よりNew Beansの登場です！</a></h2>
+          <p class="news_desc">パナマのJason農園から、Los Alpes（ロス・アルペス）区画の新しいお豆が登場しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=jason-los-alpes" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=taiwan">
+          <span class="visual">
+            <span class="visual_label">Event</span>
+            <span class="visual_ttl">TAIPEI</span>
+            <span class="visual_sub">SEE YOU IN TAIWAN</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.25</span>
+            <span class="news_cat">EVENT</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=taiwan">台湾でお会いしましょう！</a></h2>
+          <p class="news_desc">9月、台北で開催されるイベントに出展します！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=taiwan" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=big-sale-2">
+          <span class="visual">
+            <span class="visual_label">Online Store</span>
+            <span class="visual_ttl">BIG SALE</span>
+            <span class="visual_sub">VOL.2</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.24</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=big-sale-2">【BIG SALE第二弾、始まります！】</a></h2>
+          <p class="news_desc">Mel BIG SALEの第二弾が始まります！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=big-sale-2" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="info">
+        <a class="news_img" href="./news_detail.html?id=twister-cup">
+          <img src="./img/news-twister-cup.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.20</span>
+            <span class="news_cat">INFO</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=twister-cup">“カッピングに史上最高の均一性を”</a></h2>
+          <p class="news_desc">コーヒーの品質や風味を評価する「カッピング」。Mel Coffee Roastersでは、スタッフ全員が毎日のカッピングで味覚と嗅覚を磨いています。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=twister-cup" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=ochugen">
+          <img src="./img/news-ochugen.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.18</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=ochugen">【Mel 夏のお中元】感謝の気持ちを込めて…</a></h2>
+          <p class="news_desc">日頃お世話になっている方へ、感謝の気持ちをコーヒーに込めて。夏のコーヒーギフトをご用意しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=ochugen" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=santamaria">
+          <img src="./img/news-santamaria.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.17</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=santamaria">【新しくお豆が入荷しました！】</a></h2>
+          <p class="news_desc">パナマのSantamaria（サンタマリア）農園から、Geisha Naturalが入荷しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=santamaria" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=big-sale-1">
+          <span class="visual">
+            <span class="visual_label">Online Store</span>
+            <span class="visual_ttl">BIG SALE</span>
+            <span class="visual_sub">VOL.1</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.14</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=big-sale-1">【一年に一度のBIG SALE、明日から！】</a></h2>
+          <p class="news_desc">お待たせしました。一年に一度のMel BIG SALEが、いよいよ明日からスタートします！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=big-sale-1" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="info">
+        <a class="news_img" href="./news_detail.html?id=time-experience">
+          <img src="./img/news-time-experience.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.10</span>
+            <span class="news_cat">INFO</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=time-experience">「コーヒーという時間の体験」</a></h2>
+          <p class="news_desc">お店がオープンして、一年が経ちました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=time-experience" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=monthly-reward">
+          <img src="./img/news-monthly-reward.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.6</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=monthly-reward">毎月一回のご褒美に…</a></h2>
+          <p class="news_desc">季節ごとにおすすめのお豆を、毎月ご自宅にお届けするコーヒー定期便。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=monthly-reward" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=lamastus-asd">
+          <span class="visual">
+            <span class="visual_label">Process</span>
+            <span class="visual_ttl">ASD</span>
+            <span class="visual_sub">LAMASTUS FAMILY</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.7.3</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=lamastus-asd">Lamastus Familyの代表的なプロセス「ASD」のお豆が登場！</a></h2>
+          <p class="news_desc">パナマのLamastus Familyから、同農園を代表する精製方法「ASD」のお豆が登場しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=lamastus-asd" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=janson">
+          <img src="./img/news-janson.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.26</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=janson">あの”Janson農園”のお豆が登場です！</a></h2>
+          <p class="news_desc">パナマの名門、Janson（ジャンソン）農園のお豆が登場です！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=janson" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="info">
+        <a class="news_img" href="./news_detail.html?id=pure-coffee">
+          <span class="visual">
+            <span class="visual_label">Philosophy</span>
+            <span class="visual_ttl">PURE</span>
+            <span class="visual_ttl">COFFEE</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.22</span>
+            <span class="news_cat">INFO</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=pure-coffee">PURE COFFEE</a></h2>
+          <p class="news_desc">そのコーヒーは、どこで、どのように作られたのか。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=pure-coffee" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=talamanca">
+          <img src="./img/news-talamanca.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.19</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=talamanca">Talamanca農園のお豆のご紹介</a></h2>
+          <p class="news_desc">パナマのTalamanca（タラマンカ）農園から、ゲイシャのウォッシュドをご紹介します。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=talamanca" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=cold-brew-2026">
+          <img src="./img/news-cold-brew-2026.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.15</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=cold-brew-2026">お家で簡単！水出しコーヒーが今年も登場！</a></h2>
+          <p class="news_desc">ご自宅でかんたんに水出しコーヒーが作れる「COLD BREW PACK」が、今年も登場しました！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=cold-brew-2026" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=hario-nagoya">
+          <span class="visual">
+            <span class="visual_label">Collaboration</span>
+            <span class="visual_ttl">HARIO</span>
+            <span class="visual_sub">CAFE NAGOYA</span>
+          </span>
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.13</span>
+            <span class="news_cat">EVENT</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=hario-nagoya">HARIO CAFE NAGOYAとのスペシャルコラボ開催！</a></h2>
+          <p class="news_desc">HARIO CAFE NAGOYAとのスペシャルコラボイベントを開催します！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=hario-nagoya" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="beans">
+        <a class="news_img" href="./news_detail.html?id=kr-geisha">
+          <img src="./img/news-kr-geisha.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.12</span>
+            <span class="news_cat">NEW BEANS</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=kr-geisha">【Panama Geisha】Coffee Beansのご紹介</a></h2>
+          <p class="news_desc">パナマのK&amp;R農園から、ゲイシャのナチュラルをご紹介します。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=kr-geisha" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="store">
+        <a class="news_img" href="./news_detail.html?id=special-drip-pack">
+          <img src="./img/news-special-drip-pack.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.6.8</span>
+            <span class="news_cat">ONLINE STORE</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=special-drip-pack">Special Drip Pack by MEL COFFEE</a></h2>
+          <p class="news_desc">MEL COFFEEから、パナマ産ゲイシャを使った特別なドリップパックが登場しました。</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=special-drip-pack" aria-label="記事を読む">→</a>
+      </li>
+
+      <li class="news_item" data-cat="event">
+        <a class="news_img" href="./news_detail.html?id=anniversary">
+          <img src="./img/news-anniversary.jpg">
+        </a>
+        <div class="news_body">
+          <p class="news_meta">
+            <span class="news_date">2026.3.14</span>
+            <span class="news_cat">EVENT</span>
+          </p>
+          <h2 class="news_ttl"><a href="./news_detail.html?id=anniversary">「Mel Coffee Roasters Osakaは1周年を迎えます」</a></h2>
+          <p class="news_desc">2025年3月21日にグラングリーン大阪にOPENした「Mel Coffee Roasters Osaka」が1周年を迎えます！</p>
+        </div>
+        <a class="news_arrow" href="./news_detail.html?id=anniversary" aria-label="記事を読む">→</a>
+      </li>
+    </ul>
+
+    <nav class="pager" aria-label="ページ"></nav>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  news done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light subscribe">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner subscribe_inner">
+    <div class="subscribe_text">
+      <h2 class="ttl">Subscribe</h2>
+      <p class="subttl">メールマガジン・公式LINE</p>
+      <p class="text">Mel Coffee Roastersのお得な情報や最新のニュース、オンラインショップで使えるクーポン等をお届けいたします！</p>
+      <form class="subscribe_form" action="#">
+        <input class="subscribe_input" type="email" name="email" placeholder="メールアドレス" aria-label="メールアドレス" required>
+        <button class="subscribe_btn" type="submit">登録する</button>
+      </form>
+    </div>
+
+    <div class="subscribe_card">
+      <h3 class="subscribe_card_ttl">公式LINE</h3>
+      <p class="subscribe_card_text">最新ニュースやイベント情報を受け取れるほか、ポイントを貯めるとドリンク1杯プレゼント！</p>
+      <a class="subscribe_card_btn" href="https://page.line.me/?accountId=dnj4858d" target="_blank" rel="noopener">友だち追加&ensp;→</a>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  subscribe done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

@@ -1,0 +1,580 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  omakase page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.hero {
+  .hero_veil {
+    background: linear-gradient(#1a1413, #211919);
+    opacity: 0.5;
+  }
+
+  .hero_copy {
+    bottom: 155px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.concept {
+  .bg::before,
+  .bg::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .bg::before {
+    left: 50%;
+  }
+
+  .bg::after {
+    left: 75%;
+  }
+
+  .glow {
+    opacity: 0.182;
+    top: 0;
+    left: 370px;
+    width: 1140px;
+    height: 1140px;
+  }
+
+  .glow_brown {
+    opacity: 0.13;
+    top: 550px;
+    left: -350px;
+    width: 900px;
+    height: 900px;
+  }
+
+  .rotation {
+    top: 660px;
+    left: -150px;
+
+    text {
+      fill: rgba(255, 255, 255, 0.22);
+    }
+
+    circle {
+      stroke: rgba(255, 255, 255, 0.13);
+    }
+  }
+
+  .deco {
+    top: 70px;
+    left: calc(50% + 18px);
+    line-height: 1.2;
+  }
+
+  .concept_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 68px;
+    padding-top: 300px;
+    padding-bottom: 100px;
+  }
+
+  .concept_text {
+    flex: 0 1 440px;
+  }
+
+  .text {
+    line-height: 1.8;
+
+    & + .text {
+      margin-top: 1.8em;
+    }
+  }
+
+  .subttl + .text {
+    margin-top: 30px;
+  }
+
+  .concept_imgs {
+    position: relative;
+    flex: 0 1 560px;
+    aspect-ratio: 560 / 650;
+    margin-top: 30px;
+  }
+
+  .concept_main {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 82.14%;
+    height: 86.15%;
+    object-fit: cover;
+  }
+
+  .concept_sub {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    height: 29.23%;
+    object-fit: cover;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  concept done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.elements {
+  background: linear-gradient(#f0f0f0, #e8e0d9);
+
+  &::before {
+    content: none;
+  }
+
+  .rotation {
+    top: 10px;
+    right: -210px;
+
+    text {
+      fill: rgba(33, 25, 25, 0.18);
+    }
+
+    circle {
+      stroke: rgba(33, 25, 25, 0.11);
+    }
+  }
+
+  .elements_inner {
+    padding-top: 220px;
+    padding-bottom: 140px;
+  }
+
+  .elements_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 70px;
+  }
+
+  .elements_img {
+    width: 100%;
+    aspect-ratio: 320 / 400;
+    object-fit: cover;
+  }
+
+  .elements_num {
+    margin-top: 36px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #211919;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .elements_ttl {
+    margin-top: 12px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.45;
+  }
+
+  .elements_text {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  elements done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.course {
+  background: linear-gradient(#261c1a, #1a1413);
+
+  .glow {
+    opacity: 0.156;
+    top: 0;
+    left: -335px;
+    width: 1050px;
+    height: 1050px;
+  }
+
+  .glow_red {
+    opacity: 0.13;
+    top: 340px;
+    left: 540px;
+    width: 960px;
+    height: 960px;
+  }
+
+  .course_bg {
+    position: absolute;
+    inset: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.18;
+    }
+  }
+
+  .course_veil {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #211919, rgba(33, 25, 25, 0.75) 45%, rgba(33, 25, 25, 0.2));
+  }
+
+  .rotation {
+    top: 560px;
+    right: -170px;
+  }
+
+  .deco {
+    top: 60px;
+    left: 50%;
+  }
+
+  .course_inner {
+    padding-top: 240px;
+    padding-bottom: 111px;
+  }
+
+  .course_menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 72px;
+  }
+
+  .course_menu_item {
+    display: flex;
+    flex-direction: column;
+    padding: 28px 28px 32px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  .course_menu_item_top {
+    border-color: rgba(211, 45, 0, 0.6);
+  }
+
+  .course_menu_name {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .course_menu_price {
+    margin-top: auto;
+    padding-top: 32px;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+  }
+
+  .course_menu_note {
+    margin-top: 16px;
+    font-size: 13px;
+    text-align: right;
+    opacity: 0.7;
+  }
+
+  .course_body {
+    display: flex;
+    align-items: center;
+    gap: 96px;
+    margin-top: 112px;
+  }
+
+  .course_detail {
+    flex: 1;
+  }
+
+  .course_btn {
+    margin-top: 48px;
+  }
+
+  .course_row {
+    display: flex;
+    gap: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 16px;
+
+    & + .course_row {
+      padding-top: 20px;
+    }
+
+    dt {
+      flex: 0 0 110px;
+      font-weight: 400;
+      line-height: 1.45;
+    }
+
+    dd {
+      line-height: 1.7;
+    }
+  }
+
+  .course_photos {
+    position: relative;
+    flex: 0 1 500px;
+    aspect-ratio: 500 / 650;
+  }
+
+  .course_photo {
+    position: absolute;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .course_photo_sign {
+    top: 0;
+    left: 0;
+    width: 34%;
+    aspect-ratio: 209 / 242;
+  }
+
+  .course_photo_passage {
+    top: 6%;
+    right: 0;
+    width: 60%;
+    aspect-ratio: 2 / 3;
+  }
+
+  .course_photo_counter {
+    top: 46%;
+    left: 8%;
+    width: 52%;
+    aspect-ratio: 3 / 4;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  course done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.profile {
+  background: linear-gradient(#1a1413, #231918);
+
+  .glow {
+    opacity: 0.208;
+    top: 0;
+    left: -135px;
+    width: 1050px;
+    height: 1050px;
+  }
+
+  .profile_panel {
+    position: absolute;
+    top: 140px;
+    left: calc(50% - 200px);
+    right: -50vw;
+    height: 640px;
+    background: #2e2321;
+  }
+
+  .rotation {
+    top: 30px;
+    right: -150px;
+  }
+
+  .profile_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    padding-top: 200px;
+    padding-bottom: 60px;
+  }
+
+  .profile_img {
+    flex: 0 1 520px;
+    min-width: 0;
+    aspect-ratio: 520 / 600;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .profile_text {
+    flex: 0 1 440px;
+    margin-top: 100px;
+  }
+
+  .profile_list {
+    margin-top: 30px;
+    font-size: clamp(14px, 1.25vw, 16px);
+    line-height: 1.8;
+
+    span {
+      white-space: nowrap;
+    }
+  }
+
+  .text {
+    margin-top: 1.8em;
+    line-height: 1.8;
+  }
+
+  .more {
+    margin-top: 42px;
+    padding: 0 22px 5px;
+
+    &:hover,
+    &:focus-visible {
+      padding: 0 34px 5px;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  profile done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 768px) {
+  .hero .hero_copy {
+    bottom: 120px;
+  }
+
+  .concept {
+    .bg::before,
+    .bg::after {
+      display: none;
+    }
+
+    .deco {
+      left: 20px;
+    }
+
+    .concept_inner {
+      flex-direction: column;
+      gap: 48px;
+      padding-top: 200px;
+      padding-bottom: 80px;
+    }
+
+    .concept_text,
+    .concept_imgs {
+      flex: none;
+      width: 100%;
+      margin-top: 0;
+    }
+  }
+
+  .elements {
+    .elements_inner {
+      padding-top: 120px;
+      padding-bottom: 80px;
+    }
+
+    .elements_list {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      margin-top: 40px;
+    }
+
+    .elements_num {
+      margin-top: 20px;
+    }
+  }
+
+  .course {
+    .deco {
+      left: 20px;
+    }
+
+    .course_inner {
+      padding-top: 120px;
+      padding-bottom: 80px;
+    }
+
+    .course_menu {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 40px;
+    }
+
+    .course_menu_item {
+      padding: 20px 16px 24px;
+    }
+
+    .course_menu_name {
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    .course_menu_price {
+      padding-top: 20px;
+      font-size: 22px;
+    }
+
+    .course_body {
+      flex-direction: column;
+      gap: 48px;
+      margin-top: 56px;
+    }
+
+    .course_detail,
+    .course_photos {
+      flex: none;
+      width: 100%;
+    }
+
+    .course_btn {
+      width: 100%;
+      margin-top: 32px;
+    }
+
+    .course_row {
+      font-size: 14px;
+
+      dt {
+        flex-basis: 80px;
+      }
+    }
+  }
+
+  .profile {
+    .profile_panel {
+      display: none;
+    }
+
+    .profile_inner {
+      flex-direction: column;
+      gap: 40px;
+      padding-top: 120px;
+      padding-bottom: 80px;
+    }
+
+    .profile_img,
+    .profile_text {
+      flex: none;
+      width: 100%;
+      margin-top: 0;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */

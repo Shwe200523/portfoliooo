@@ -1,0 +1,129 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  beans page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.beans {
+
+  .bean_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .bean_link {
+    display: block;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    overflow: hidden;
+
+    &:hover,
+    &:focus-visible {
+      border-color: #d32d00;
+    }
+
+    &:hover .bean_img {
+      transform: scale(1.04);
+    }
+  }
+
+  .bean_img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .bean_body {
+    padding: 20px 22px 24px;
+  }
+
+
+  .bean_meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    line-height: 1.45;
+    letter-spacing: 0.1em;
+  }
+
+  .bean_cat {
+    color: #d32d00;
+  }
+
+  .bean_date {
+    opacity: 0.6;
+  }
+
+  .bean_name {
+    margin-top: 10px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+
+  .bean_spec {
+    margin-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .bean_row {
+    display: grid;
+    grid-template-columns: 3.5em 1fr;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 13px;
+    line-height: 1.6;
+
+    dt {
+      opacity: 0.6;
+    }
+  }
+
+  .bean_note {
+    margin-top: 14px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .bean_note_label {
+    display: block;
+    margin-bottom: 2px;
+    color: #d32d00;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+
+  .bean_shop {
+    width: fit-content;
+    margin: 56px auto 0;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  beans done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (タブレット・スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 1024px) {
+  .beans .bean_list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .beans .bean_list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 32px;
+  }
+}

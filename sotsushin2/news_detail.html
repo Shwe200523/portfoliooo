@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/detail.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>NEWS | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg"></div>
+
+  <div class="js-header"></div>
+
+  <div class="hero_copy">
+    <p class="hero_ttl" id="articleType">News</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span><a id="articleCrumb" href="./news.html">NEWS</a><span>/</span><b class="hero_path_ttl" id="articleCrumbTtl"></b></p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<article class="sec sec_light article">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner article_inner">
+    <p class="article_meta">
+      <span class="article_date" id="articleDate"></span>
+      <span class="article_cat" id="articleCat"></span>
+    </p>
+    <h1 class="article_ttl" id="articleTitle"></h1>
+    <figure class="article_img" id="articleImg"></figure>
+
+    <div class="article_body" id="articleBody"></div>
+
+    <nav class="article_pager">
+      <a class="article_prev" id="articlePrev">←&ensp;前の記事へ</a>
+      <a class="article_back" id="articleBack" href="./news.html">一覧へ戻る</a>
+      <a class="article_next" id="articleNext">次の記事へ&ensp;→</a>
+    </nav>
+  </div>
+</article>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  article done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec related">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner">
+    <h2 class="ttl" id="relatedTtl">Related News</h2>
+    <p class="subttl" id="relatedSubttl">関連するニュース</p>
+    <ul class="related_list" id="relatedList"></ul>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  related done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<script src="./js/news_detail.js"></script>
+</body>
+</html>

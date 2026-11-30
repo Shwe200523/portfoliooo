@@ -1,0 +1,254 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  privacy page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.hero {
+  height: 360px;
+  min-height: 0;
+
+  .hero_bg {
+    background: linear-gradient(#120e0d, #1a1413);
+  }
+
+  .glow {
+    top: -300px;
+    left: 600px;
+    width: 900px;
+    height: 900px;
+  }
+
+  .hero_copy {
+    bottom: 22px;
+  }
+
+  .hero_ttl {
+    font-size: clamp(36px, 4.4vw, 56px);
+  }
+
+  .hero_path {
+    margin: 6px 0 0 4px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.policy {
+  overflow: clip;
+
+  .glow {
+    opacity: 0.13;
+    top: 45px;
+    left: -300px;
+    width: 900px;
+    height: 900px;
+  }
+
+  .policy_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 68px;
+    padding-top: 80px;
+    padding-bottom: 120px;
+  }
+
+  .policy_index {
+    position: sticky;
+    top: 120px;
+    flex: 0 0 260px;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+  }
+
+  .policy_index_ttl {
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(33, 25, 25, 0.3);
+    color: #d32d00;
+    font-size: 13px;
+    line-height: 1.45;
+    letter-spacing: 0.2em;
+  }
+
+  .policy_index_list {
+    margin-top: 7px;
+  }
+
+  .policy_index_link {
+    display: block;
+    padding: 8px 0;
+    font-size: 13px;
+    line-height: 20px;
+    opacity: 0.8;
+
+    &:hover,
+    &:focus-visible,
+    &.is-current {
+      color: #d32d00;
+      opacity: 1;
+    }
+  }
+
+  .policy_body {
+    flex: 0 1 808px;
+    min-width: 0;
+  }
+
+  .policy_lead {
+    font-size: clamp(14px, 1.25vw, 16px);
+    line-height: 2.1;
+  }
+
+  .policy_item {
+    margin-top: 56px;
+    scroll-margin-top: 40px;
+  }
+
+  .policy_lead + .policy_item {
+    margin-top: 46px;
+  }
+
+  .policy_ttl {
+    display: flex;
+    align-items: baseline;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(33, 25, 25, 0.3);
+    font-weight: 400;
+    font-size: clamp(18px, 1.8vw, 22px);
+    line-height: 1.45;
+
+    .num {
+      flex: 0 0 48px;
+    }
+  }
+
+  .text {
+    font-size: clamp(14px, 1.2vw, 15px);
+    line-height: 2.1;
+  }
+
+  .policy_ttl + .text {
+    margin-top: 24px;
+  }
+
+  .policy_list {
+    font-size: clamp(14px, 1.2vw, 15px);
+    line-height: 2.1;
+
+    li {
+      padding-left: 1em;
+      text-indent: -1em;
+
+      &::before {
+        content: "・";
+      }
+    }
+  }
+
+  .policy_contact {
+    margin-top: 24px;
+    padding: 31px 35px 53px;
+    border: 1px solid rgba(33, 25, 25, 0.15);
+    background: #ffffff;
+
+    .text {
+      margin-top: 18px;
+      line-height: 2;
+
+      a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+    }
+  }
+
+  .policy_contact_name {
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .policy_date {
+    margin-top: 48px;
+    font-size: 14px;
+    line-height: 1.45;
+    text-align: right;
+    opacity: 0.7;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  policy done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 1024px) {
+  .policy {
+    .policy_inner {
+      gap: 40px;
+    }
+
+    .policy_index {
+      flex-basis: 220px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 280px;
+
+    .hero_copy {
+      bottom: 24px;
+    }
+
+    .hero_ttl {
+      font-size: clamp(28px, 8vw, 36px);
+    }
+  }
+
+  .policy {
+    .policy_inner {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 40px;
+      padding-top: 56px;
+      padding-bottom: 80px;
+    }
+
+    .policy_index {
+      position: static;
+      flex: none;
+      max-height: none;
+    }
+
+    .policy_item {
+      margin-top: 48px;
+    }
+
+    .policy_ttl .num {
+      flex-basis: 40px;
+    }
+
+    .policy_contact {
+      padding: 24px 20px 32px;
+    }
+
+    .policy_date {
+      margin-top: 32px;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */

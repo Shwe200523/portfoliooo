@@ -1,0 +1,318 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  about page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.hero {
+  .hero_veil {
+    background: linear-gradient(rgba(18, 14, 13, 0.7), rgba(26, 20, 19, 0.7) 60%, #1a1413);
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.founder {
+  .deco {
+    top: 60px;
+  }
+
+  .glow {
+    top: 300px;
+    left: 500px;
+    width: 1100px;
+    height: 1100px;
+  }
+
+  .rotation {
+    top: 760px;
+    right: -180px;
+  }
+
+  .founder_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    padding-top: 240px;
+    padding-bottom: 180px;
+  }
+
+  .founder_img {
+    flex: 0 1 520px;
+    min-width: 0;
+    aspect-ratio: 520 / 680;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .founder_text {
+    flex: 0 1 440px;
+    min-width: 0;
+    margin-top: 60px;
+  }
+
+  .founder_catch {
+    font-weight: 400;
+    white-space: nowrap;
+    font-size: clamp(28px, 3.4vw, 44px);
+    line-height: 1.45;
+  }
+
+  .founder_en {
+    margin: 10px 0 0 4px;
+    font-size: clamp(16px, 1.6vw, 20px);
+    line-height: 1.45;
+    opacity: 0.6;
+  }
+
+  .founder_en + .text {
+    margin-top: 57px;
+  }
+
+  .founder_sign {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 56px;
+    font-size: 18px;
+    line-height: 1.45;
+
+    &::before {
+      content: "";
+      width: 80px;
+      height: 1px;
+      background: #ffffff;
+    }
+  }
+
+  .more {
+    margin-top: 48px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  founder done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.brand {
+  .deco {
+    top: 60px;
+  }
+
+  .glow {
+    opacity: 0.13;
+    top: 0;
+    left: 700px;
+    width: 800px;
+    height: 800px;
+  }
+
+  .rotation {
+    top: 700px;
+    left: -170px;
+  }
+
+  .brand_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
+    padding-top: 240px;
+    padding-bottom: 90px;
+  }
+
+  .brand_text {
+    flex: 0 1 480px;
+    min-width: 0;
+  }
+
+  .brand_lead {
+    margin-top: 70px;
+    font-size: clamp(22px, 2.5vw, 32px);
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+
+  .brand_lead + .text {
+    margin-top: 38px;
+  }
+
+  .brand_imgs {
+    position: relative;
+    flex: 0 1 490px;
+    aspect-ratio: 490 / 530;
+    margin: 140px -30px 0 0;
+  }
+
+  .brand_img1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 69.39%;
+    height: 83.02%;
+    object-fit: cover;
+  }
+
+  .brand_img2 {
+    position: absolute;
+    top: 32.08%;
+    left: 42.86%;
+    width: 57.14%;
+    height: 67.92%;
+    border: 10px solid #f1ece5;
+    object-fit: cover;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  brand done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.craft {
+  .glow {
+    opacity: 0.156;
+    top: 200px;
+    left: -300px;
+    width: 1000px;
+    height: 1000px;
+  }
+
+  .rotation {
+    top: 640px;
+    right: -180px;
+  }
+
+  .craft_inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    padding-top: 140px;
+    padding-bottom: 60px;
+  }
+
+  .craft_img {
+    flex: 0 1 520px;
+    min-width: 0;
+    aspect-ratio: 520 / 720;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .craft_text {
+    flex: 0 1 440px;
+    margin-top: 120px;
+  }
+
+  .num + .ttl {
+    margin-top: 11px;
+  }
+
+  .subttl + .text {
+    margin-top: 30px;
+  }
+}
+
+.craft_reverse {
+  background: linear-gradient(#261c1a, #1a1413);
+
+  .glow {
+    left: 600px;
+  }
+
+  .rotation {
+    top: 620px;
+    right: auto;
+    left: -170px;
+  }
+
+  .deco {
+    left: 40px;
+  }
+
+  .craft_inner {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  craft done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.cta {
+  padding: 138px 0;
+
+  .cta_veil {
+    opacity: 0.65;
+  }
+
+  .lead {
+    font-size: clamp(20px, 2.2vw, 28px);
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  cta done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 960px) {
+  .brand .brand_lead {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 768px) {
+  .founder .founder_inner,
+  .brand .brand_inner,
+  .craft .craft_inner {
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+
+  .founder .founder_img,
+  .founder .founder_text,
+  .brand .brand_text,
+  .craft .craft_img,
+  .craft .craft_text {
+    flex: none;
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .brand .brand_imgs {
+    flex: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  .brand .brand_lead {
+    margin-top: 40px;
+    font-size: 5.2vw;
+  }
+
+  .craft_reverse .deco {
+    left: 20px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/reservation.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>RESERVATION | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/omakase-hero.png">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Reservation</h1>
+    <p class="hero_sub">ご予約 ／ COFFEE OMAKASE</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span><a href="./omakase.html">COFFEE OMAKASE</a><span>/</span>RESERVATION</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec course">
+  <div class="bg">
+    <span class="glow"></span>
+    <svg class="rotation rotation_440" viewBox="0 0 440 440">
+      <defs><path id="rotCourse" d="M440 220A220 220 0 1 1 0 220A220 220 0 1 1 440 220"/></defs>
+      <circle cx="220" cy="220" r="172"/>
+      <text><textPath href="#rotCourse">RESERVATION ・ RESERVE THE TABLE ・ </textPath></text>
+    </svg>
+    <p class="deco deco_r">OMAKASE</p>
+  </div>
+
+  <div class="inner">
+    <h2 class="ttl">OMAKASE Course</h2>
+    <p class="subttl">コーヒーとペアリングが織りなす、五感のガストロノミー。</p>
+    <p class="text">MEL COFFEEは完全予約制です。ご希望の日時・人数をお選びのうえ、ご予約ください。<br>世界中から厳選した希少なコンペティションロットを使用した、五感すべてで味わう体験をご用意してお待ちしております。</p>
+
+    <ol class="steps">
+      <li class="steps_item is-current"><span class="steps_num">1</span>日時・人数</li>
+      <li class="steps_item"><span class="steps_num">2</span>お客様情報</li>
+      <li class="steps_item"><span class="steps_num">3</span>確認</li>
+      <li class="steps_item"><span class="steps_num">4</span>完了</li>
+    </ol>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  course done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light reserve">
+  <div class="bg">
+    <span class="glow"></span>
+  </div>
+
+  <div class="inner">
+    <h2 class="reserve_ttl"><span class="num">01</span>コースを選ぶ</h2>
+    <div class="plan_list">
+      <label class="plan">
+        <input class="plan_input" type="radio" name="course" value="Tasting Experience" data-price="7,500">
+        <span class="plan_box">
+          <span class="plan_name">Tasting Experience</span>
+          <span class="plan_sub">テイスティング</span>
+          <span class="plan_desc">コーヒー3種類とブラインドコーヒーの体験。<br>ドリンクのみをお楽しみいただくコースです。<br>約45分〜1時間</span>
+          <span class="plan_price">お一人様 ¥7,500（税込）</span>
+        </span>
+      </label>
+      <label class="plan">
+        <input class="plan_input" type="radio" name="course" value="COFFEE OMAKASE - Kouyou・Discovery" data-price="11,000">
+        <span class="plan_box">
+          <span class="plan_name">Discovery</span>
+          <span class="plan_sub">COFFEE OMAKASE - Kouyou</span>
+          <span class="plan_desc">4種類のコーヒーと、3種類のペアリング。<br>約1時間〜1時間半</span>
+          <span class="plan_price">お一人様 ¥11,000（税込）</span>
+        </span>
+      </label>
+      <label class="plan">
+        <input class="plan_input" type="radio" name="course" value="COFFEE OMAKASE - Kouyou・Immersion Experience" data-price="15,000">
+        <span class="plan_box">
+          <span class="plan_name">Immersion Experience</span>
+          <span class="plan_sub">COFFEE OMAKASE - Kouyou</span>
+          <span class="plan_desc">6種類のコーヒーと、4種類のペアリング。<br>約2時間〜2時間半</span>
+          <span class="plan_price">お一人様 ¥15,000（税込）</span>
+        </span>
+      </label>
+      <label class="plan">
+        <input class="plan_input" type="radio" name="course" value="COFFEE OMAKASE - Kouyou・Top Lot Selection" data-price="50,000">
+        <span class="plan_box">
+          <span class="plan_name">Top Lot Selection</span>
+          <span class="plan_sub">COFFEE OMAKASE - Kouyou</span>
+          <span class="plan_desc">6種類のコーヒーと、4種類のペアリング。<br>Top of Top のコーヒー3種類を含むコースです。<br>約2時間〜2時間半</span>
+          <span class="plan_price">お一人様 ¥50,000（税込）</span>
+        </span>
+      </label>
+    </div>
+    <p class="plan_note">※ コーヒーとペアリングは四季ごとに変わります。コースのご提供は MEL COFFEE（四ツ橋）のみです。</p>
+
+    <div class="reserve_cards">
+      <div class="reserve_card cal">
+        <h2 class="reserve_ttl"><span class="num">02</span>日付を選ぶ</h2>
+        <div class="cal_head">
+          <button type="button" class="cal_arrow" id="calPrev" aria-label="前の月">‹</button>
+          <p class="cal_month" id="calMonth">2026年 10月</p>
+          <button type="button" class="cal_arrow" id="calNext" aria-label="次の月">›</button>
+        </div>
+        <ul class="cal_week">
+          <li>日</li>
+          <li>月</li>
+          <li>火</li>
+          <li>水</li>
+          <li>木</li>
+          <li>金</li>
+          <li>土</li>
+        </ul>
+        <div class="cal_days" id="calDays"></div>
+        <ul class="cal_legend">
+          <li class="cal_legend_open">予約可</li>
+          <li>グレー：定休日（月・木）</li>
+        </ul>
+      </div>
+
+      <div class="reserve_card detail">
+        <h2 class="reserve_ttl"><span class="num">03</span>人数を選ぶ</h2>
+        <div class="choice_list">
+          <label class="choice"><input type="radio" name="people" value="1"><span>1名</span></label>
+          <label class="choice"><input type="radio" name="people" value="2"><span>2名</span></label>
+          <label class="choice"><input type="radio" name="people" value="3"><span>3名</span></label>
+          <label class="choice"><input type="radio" name="people" value="4"><span>4名</span></label>
+        </div>
+        <p class="detail_note">5名以上のご予約はメールにてご相談ください。</p>
+
+        <h2 class="reserve_ttl detail_ttl"><span class="num">04</span>時間を選ぶ</h2>
+        <div class="choice_list">
+          <label class="choice"><input type="radio" name="time" value="10:00"><span>10:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="11:00"><span>11:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="12:00"><span>12:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="13:00"><span>13:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="14:00"><span>14:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="15:00"><span>15:00</span></label>
+          <label class="choice"><input type="radio" name="time" value="16:00"><span>16:00</span></label>
+        </div>
+
+        <div class="detail_summary">
+          <p class="detail_label">ご予約内容</p>
+          <p class="detail_main" id="reserveSummary">コース・日付・人数・時間を選択してください</p>
+          <p class="detail_sub" id="reserveCourse">コース未選択 ／ MEL COFFEE（四ツ橋）</p>
+        </div>
+        <a class="btn btn_dark detail_btn is-disabled" id="reserveNext" href="./reservation_info.html">お客様情報の入力へ&ensp;→</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  reserve done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec info">
+  <div class="bg">
+    <span class="glow glow_brown"></span>
+  </div>
+
+  <div class="inner">
+    <h2 class="ttl">Information</h2>
+    <p class="subttl">店舗情報・ご来店にあたって</p>
+
+    <div class="info_list">
+      <div>
+        <h3 class="info_ttl">OPEN – CLOSE</h3>
+        <p class="info_text">HOURS&ensp;10:00 – 18:00<br>CLOSED&ensp;Mon / Thu</p>
+      </div>
+      <div>
+        <h3 class="info_ttl">ADDRESS</h3>
+        <p class="info_text">〒550-0013<br>大阪市西区新町1-4-21<br>四ツ橋駅より1分／心斎橋駅より5分</p>
+      </div>
+      <div>
+        <h3 class="info_ttl">MAIL</h3>
+        <p class="info_text"><a href="mailto:melcoffee.r@gmail.com">melcoffee.r@gmail.com</a><br>ご予約の変更・5名以上のご相談はこちら</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  info done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

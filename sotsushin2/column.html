@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Yuji+Mai&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/column.css">
+<link rel="stylesheet" href="./css/animation.css">
+<script src="./js/include.js"></script>
+<title>COLUMN | Mel Coffee Roasters</title>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero_bg">
+    <img class="hero_img" src="./img/col-coldbrew.jpg">
+    <div class="hero_veil"></div>
+  </div>
+
+  <div class="js-header"></div>
+
+  <div class="hero_copy">
+    <h1 class="hero_ttl">Column</h1>
+    <p class="hero_sub">Let’s talk about coffee</p>
+    <p class="hero_path"><a href="./index.html">HOME</a><span>/</span>COLUMN</p>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec pickup">
+  <div class="bg">
+    <span class="glow"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotPickup" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotPickup">ABOUT COFFEE ・ MEL COFFEE ROASTERS ・ </textPath></text>
+    </svg>
+    <p class="deco deco_r">Column</p>
+  </div>
+
+  <div class="inner">
+    <p class="text pickup_lead">Mel Coffeeが不定期で更新するコラムです。コーヒーにまつわる事など、気軽に書いていきます。<br>お時間のあるときにぜひ読んでみてください。</p>
+
+    <div class="tabs">
+      <input class="tabs_input" type="radio" name="cat" id="cat-all" checked>
+      <label class="tabs_btn" for="cat-all">ALL</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-shop">
+      <label class="tabs_btn" for="cat-shop">SHOP</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-beans">
+      <label class="tabs_btn" for="cat-beans">BEANS</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-brewing">
+      <label class="tabs_btn" for="cat-brewing">BREWING</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-subscription">
+      <label class="tabs_btn" for="cat-subscription">SUBSCRIPTION</label>
+      <input class="tabs_input" type="radio" name="cat" id="cat-culture">
+      <label class="tabs_btn" for="cat-culture">CULTURE</label>
+    </div>
+
+    <article class="pickup_item" data-cat="shop">
+      <a class="pickup_img" href="./column_detail.html?id=grand-open">
+        <img src="./img/col-grandopen.png">
+      </a>
+      <div class="pickup_body">
+        <p class="pickup_label">PICK UP</p>
+        <p class="pickup_date">2025.11.18</p>
+        <h2 class="pickup_ttl"><a href="./column_detail.html?id=grand-open">『MEL COFFEE』が<br>グランドオープンいたしました！</a></h2>
+        <p class="pickup_desc">いつもMel Coffee Roastersをご利用くださりありがとうございます。2025年7月12日、ついに四ツ橋に『MEL COFFEE』がオープンしました。コース仕立てで味わう“COFFEE OMAKASE”の世界をご紹介します。</p>
+        <a class="more pickup_more" href="./column_detail.html?id=grand-open">READ MORE</a>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  pick up done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<section class="sec sec_light latest">
+  <div class="bg">
+    <span class="glow"></span>
+    <svg class="rotation" viewBox="0 0 420 420">
+      <defs><path id="rotLatest" d="M420 210A210 210 0 1 1 0 210A210 210 0 1 1 420 210"/></defs>
+      <circle cx="210" cy="210" r="162"/>
+      <text><textPath href="#rotLatest">MEL COFFEE ROASTERS ・ COLUMN ・ </textPath></text>
+    </svg>
+  </div>
+
+  <div class="inner">
+    <h2 class="ttl">Latest Articles</h2>
+    <p class="subttl">最新のコラム</p>
+
+    <ul class="latest_list" data-pager="8">
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=roast-level">
+          <figure class="latest_img"><img src="./img/about-roast.jpg"></figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2025.9.10</span></p>
+          <h3 class="latest_name">焙煎度で変わる、<br>コーヒーの味わい</h3>
+        </a>
+      </li>
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=process">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Process</span>
+              <span class="visual_ttl">WASHED</span>
+              <span class="visual_ttl">NATURAL</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2025.8.2</span></p>
+          <h3 class="latest_name">ウォッシュド・ナチュラル・ハニー<br>精製方法のちがい</h3>
+        </a>
+      </li>
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=geisha">
+          <figure class="latest_img"><img src="./img/omakase-glass.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2025.6.20</span></p>
+          <h3 class="latest_name">ゲイシャ品種とは？</h3>
+        </a>
+      </li>
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=best-of-panama">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Auction</span>
+              <span class="visual_ttl">BEST OF</span>
+              <span class="visual_ttl">PANAMA</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2025.5.28</span></p>
+          <h3 class="latest_name">「Best of Panama」ってなに？</h3>
+        </a>
+      </li>
+      <li data-cat="shop">
+        <a class="latest_link" href="./column_detail.html?id=osaka">
+          <figure class="latest_img"><img src="./img/col-timeout.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SHOP</span><span class="latest_date">2025.4.17</span></p>
+          <h3 class="latest_name">Mel Coffee Roasters Osaka</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=hand-drip">
+          <figure class="latest_img"><img src="./img/about-pourover.jpg"></figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2025.3.5</span></p>
+          <h3 class="latest_name">はじめてのハンドドリップ</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=grind">
+          <figure class="latest_img"><img src="./img/omakase-drip.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2025.1.22</span></p>
+          <h3 class="latest_name">挽き目で味はどう変わる？</h3>
+        </a>
+      </li>
+      <li data-cat="shop">
+        <a class="latest_link" href="./column_detail.html?id=gift-guide">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Gift</span>
+              <span class="visual_ttl">COFFEE</span>
+              <span class="visual_ttl">GIFT</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">SHOP</span><span class="latest_date">2024.12.1</span></p>
+          <h3 class="latest_name">コーヒーギフトの選び方</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=water-temp">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Brewing</span>
+              <span class="visual_ttl">90℃</span>
+              <span class="visual_sub">WATER TEMPERATURE</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2024.11.12</span></p>
+          <h3 class="latest_name">お湯の温度と、<br>味のバランス</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=iced-coffee">
+          <figure class="latest_img"><img src="./img/omakase-shots.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2024.7.8</span></p>
+          <h3 class="latest_name">急冷式アイスコーヒーの淹れ方</h3>
+        </a>
+      </li>
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=storage">
+          <figure class="latest_img"><img src="./img/about-shelf.jpg"></figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2024.5.30</span></p>
+          <h3 class="latest_name">コーヒー豆のおいしい保存方法</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=cold-brew">
+          <figure class="latest_img"><img src="./img/col-coldbrew.jpg"></figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2024.4.17</span></p>
+          <h3 class="latest_name">COLD BREW PACK |<br>おいしい作り方</h3>
+        </a>
+      </li>
+      <li data-cat="brewing">
+        <a class="latest_link" href="./column_detail.html?id=ultrakoki">
+          <figure class="latest_img"><img src="./img/col-ultrakoki.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">BREWING</span><span class="latest_date">2024.2.15</span></p>
+          <h3 class="latest_name">Ultrakoki -COFFEESECRET-<br>について</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=cupping">
+          <figure class="latest_img"><img src="./img/about-sensory.jpg"></figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2023.11.6</span></p>
+          <h3 class="latest_name">カッピングってなに？</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=specialty">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">What is</span>
+              <span class="visual_ttl">SPECIALTY</span>
+              <span class="visual_ttl">COFFEE</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2023.8.19</span></p>
+          <h3 class="latest_name">スペシャルティコーヒーを<br>扱うお店</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=q-grader">
+          <figure class="latest_img"><img src="./img/omakase-profile.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2023.6.14</span></p>
+          <h3 class="latest_name">Qグレーダーという仕事</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=pairing">
+          <figure class="latest_img"><img src="./img/omakase-pairing.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2023.3.20</span></p>
+          <h3 class="latest_name">コーヒーとフードのペアリング</h3>
+        </a>
+      </li>
+      <li data-cat="shop">
+        <a class="latest_link" href="./column_detail.html?id=probat">
+          <figure class="latest_img"><img src="./img/omakase-roaster.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SHOP</span><span class="latest_date">2023.1.18</span></p>
+          <h3 class="latest_name">焙煎機の話</h3>
+        </a>
+      </li>
+      <li data-cat="beans">
+        <a class="latest_link" href="./column_detail.html?id=jsc2022">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Champion Beans</span>
+              <span class="visual_ttl">JSC</span>
+              <span class="visual_ttl">2022</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">BEANS</span><span class="latest_date">2022.10.18</span></p>
+          <h3 class="latest_name">ジャパン サイフォニスト チャンピオンシップ<br>(JSC) 2022 優勝コーヒー豆</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=coffee-day-2022">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">October 1st</span>
+              <span class="visual_ttl">COFFEE</span>
+              <span class="visual_ttl">DAY</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2022.10.1</span></p>
+          <h3 class="latest_name">【International Coffee day |<br>10月1日は国際コーヒーの日】</h3>
+        </a>
+      </li>
+      <li data-cat="shop">
+        <a class="latest_link" href="./column_detail.html?id=mothers-day-2022">
+          <figure class="latest_img"><img src="./img/onlineshop-box.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SHOP</span><span class="latest_date">2022.4.15</span></p>
+          <h3 class="latest_name">Mel Coffee Roasters<br>母の日コーヒーギフト・プレゼントランキング!!</h3>
+        </a>
+      </li>
+      <li data-cat="subscription">
+        <a class="latest_link" href="./column_detail.html?id=subscription-april">
+          <figure class="latest_img"><img src="./img/col-nn.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SUBSCRIPTION</span><span class="latest_date">2022.3.24</span></p>
+          <h3 class="latest_name">April | SUBSCRIPTION |<br>4月のコーヒー定期便</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=melbourne-2">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Coffee Culture</span>
+              <span class="visual_ttl">MELBOURNE</span>
+              <span class="visual_sub">VOL.2</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2022.2.18</span></p>
+          <h3 class="latest_name">メルボルンのスペシャルティコーヒー<br>VOL.2</h3>
+        </a>
+      </li>
+      <li data-cat="culture">
+        <a class="latest_link" href="./column_detail.html?id=melbourne">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Coffee Culture</span>
+              <span class="visual_ttl">MELBOURNE</span>
+              <span class="visual_sub">VOL.1</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">CULTURE</span><span class="latest_date">2022.1.11</span></p>
+          <h3 class="latest_name">メルボルンのスペシャルティコーヒー<br>VOL.1</h3>
+        </a>
+      </li>
+      <li data-cat="shop">
+        <a class="latest_link" href="./column_detail.html?id=shinmachi">
+          <figure class="latest_img"><img src="./img/about-storefront.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SHOP</span><span class="latest_date">2021.12.3</span></p>
+          <h3 class="latest_name">新町の焙煎所から</h3>
+        </a>
+      </li>
+      <li data-cat="subscription">
+        <a class="latest_link" href="./column_detail.html?id=subscription-nov">
+          <figure class="latest_img"><img src="./img/col-subscription.png"></figure>
+          <p class="latest_meta"><span class="latest_cat">SUBSCRIPTION</span><span class="latest_date">2021.10.14</span></p>
+          <h3 class="latest_name">【11月 | コーヒー定期便のご案内】</h3>
+        </a>
+      </li>
+      <li data-cat="subscription">
+        <a class="latest_link" href="./column_detail.html?id=subscription-oct">
+          <figure class="latest_img">
+            <span class="visual">
+              <span class="visual_label">Subscription</span>
+              <span class="visual_ttl">OCTOBER</span>
+              <span class="visual_sub">HONDURAS</span>
+            </span>
+          </figure>
+          <p class="latest_meta"><span class="latest_cat">SUBSCRIPTION</span><span class="latest_date">2021.9.9</span></p>
+          <h3 class="latest_name">October | SUBSCRIPTION |<br>10月のコーヒー定期便</h3>
+        </a>
+      </li>
+    </ul>
+
+    <nav class="pager" aria-label="ページ"></nav>
+  </div>
+</section>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  latest done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+<div class="js-footer"></div>
+<!-- ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                 footer done
+     ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  recruit page
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.hero {
+  height: 560px;
+  min-height: 0;
+
+  .hero_veil {
+    background: linear-gradient(rgba(18, 14, 13, 0.6), rgba(26, 20, 19, 0.7) 60%, #1a1413);
+  }
+
+  .hero_copy {
+    bottom: 80px;
+  }
+
+  .hero_sub {
+    font-size: clamp(22px, 2.5vw, 32px);
+    opacity: 0.85;
+  }
+
+  .hero_path {
+    margin: 48px 0 0 4px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  hero done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.crew_btn {
+  display: inline-block;
+  padding: 20px 48px;
+  background: #d32d00;
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+
+  &:hover,
+  &:focus-visible {
+    background: #b32600;
+  }
+}
+
+.crew {
+  .deco_r {
+    right: 72px;
+  }
+
+  .glow {
+    top: -60px;
+    left: 500px;
+    width: 1100px;
+    height: 1100px;
+  }
+
+  .inner {
+    padding-top: 80px;
+    padding-bottom: 144px;
+  }
+
+  .crew_lead {
+    max-width: 680px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .crew_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    margin-top: 100px;
+  }
+
+  .crew_img {
+    position: relative;
+    flex: 0 1 520px;
+    min-width: 0;
+    aspect-ratio: 520 / 736;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 24px -24px -24px 24px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    img {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .crew_text {
+    flex: 0 1 536px;
+    min-width: 0;
+    padding-top: 16px;
+  }
+
+  .crew_label {
+    color: #d32d00;
+    font-size: 12px;
+    line-height: 1.45;
+    letter-spacing: 0.2em;
+  }
+
+  .crew_ttl {
+    margin-top: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    font-weight: 400;
+    font-size: clamp(32px, 3.4vw, 44px);
+    line-height: 1.3;
+  }
+
+  .crew_sub {
+    margin-top: 8px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .crew_catch {
+    margin-top: 38px;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .crew_list {
+    margin-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .crew_item {
+    display: flex;
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .crew_num {
+    flex: 0 0 48px;
+    color: #d32d00;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+  }
+
+  .crew_note {
+    margin-top: 32px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .crew_btn {
+    margin-top: 40px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  crew done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+.flow {
+  text-align: center;
+
+  .glow {
+    opacity: 0.13;
+    top: -220px;
+    left: 760px;
+    width: 800px;
+    height: 800px;
+  }
+
+  .rotation {
+    top: 548px;
+    left: -182px;
+    width: 324px;
+    height: 324px;
+  }
+
+  .inner {
+    padding-top: 100px;
+    padding-bottom: 124px;
+  }
+
+  .ttl {
+    font-size: clamp(30px, 3.2vw, 40px);
+  }
+
+  .ttl,
+  .subttl {
+    text-align: left;
+  }
+
+  .flow_list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 44px;
+    text-align: left;
+  }
+
+  .flow_card {
+    min-height: 220px;
+    padding: 30px 28px;
+    background: rgba(255, 255, 255, 0.85);
+  }
+
+  .flow_step {
+    color: #d32d00;
+    font-size: 11px;
+    line-height: 1.45;
+    letter-spacing: 0.2em;
+  }
+
+  .flow_num {
+    margin-top: 2px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(33, 25, 25, 0.2);
+    color: #d32d00;
+    font-size: 32px;
+    line-height: 1.45;
+  }
+
+  .flow_ttl {
+    margin-top: 16px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .flow_text {
+    margin-top: 10px;
+    color: rgba(33, 25, 25, 0.75);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .flow_end {
+    margin-top: 80px;
+    font-size: clamp(16px, 1.6vw, 20px);
+    line-height: 1.45;
+  }
+
+  .crew_btn {
+    margin-top: 32px;
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  flow done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp (スマホ)
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+@media (max-width: 1024px) {
+  .crew {
+    .crew_inner {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 64px;
+    }
+
+    .crew_img {
+      flex: none;
+      width: calc(100% - 24px);
+      max-width: 520px;
+    }
+
+    .crew_text {
+      flex: none;
+      padding-top: 0;
+    }
+  }
+
+  .flow .flow_list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 100svh;
+    max-height: 640px;
+
+    .hero_path {
+      margin-top: 24px;
+      margin-left: 0;
+    }
+  }
+
+  .crew {
+    .inner {
+      padding-top: 120px;
+      padding-bottom: 96px;
+    }
+
+    .crew_lead br,
+    .crew_catch br {
+      display: none;
+    }
+
+    .crew_inner {
+      margin-top: 48px;
+      gap: 56px;
+    }
+
+    .crew_img::before {
+      inset: 16px -16px -16px 16px;
+    }
+
+    .crew_catch {
+      margin-top: 28px;
+    }
+  }
+
+  .crew_btn {
+    display: block;
+    padding: 18px 24px;
+    text-align: center;
+  }
+
+  .flow {
+    .inner {
+      padding-top: 80px;
+      padding-bottom: 96px;
+    }
+
+    .flow_list {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .flow_card {
+      min-height: 0;
+      padding: 24px 24px 28px;
+    }
+
+    .flow_end {
+      margin-top: 48px;
+    }
+  }
+}
+
+/* ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+                  sp done
+   ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
