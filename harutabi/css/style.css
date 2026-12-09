@@ -1,0 +1,908 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3e3e7;
+  background-image: url(../img/bg_washi.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #2b2729;
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  base done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.title {
+  margin-bottom: 40px;
+  color: #b6506f;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+  text-align: center;
+
+  span {
+    display: block;
+    margin-bottom: 6px;
+    color: #2b2729;
+    font-size: 12px;
+    letter-spacing: 0.4em;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  title done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.side_left {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 675px;
+  height: 100vh;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 88px;
+    background: url(../img/parts_dots.svg) no-repeat;
+  }
+
+  &::before {
+    top: 44%;
+    left: 40%;
+  }
+
+  &::after {
+    bottom: 5%;
+    left: 6%;
+  }
+
+  img {
+    position: absolute;
+    padding: 8px;
+    background-color: #fff;
+    box-shadow: 14px 14px 0 #efc3d0;
+    object-fit: cover;
+  }
+
+  .side_left_photo02,
+  .side_left_photo04,
+  .side_left_photo06 {
+    box-shadow: -14px 14px 0 #d9a5b5;
+  }
+
+  .side_left_photo01 {
+    top: 10%;
+    left: 4%;
+    height: 24%;
+    max-width: 42%;
+  }
+
+  .side_left_photo02 {
+    top: 24%;
+    left: 60%;
+    height: 33%;
+    max-width: 36%;
+  }
+
+  .side_left_photo03 {
+    top: 56%;
+    left: 10%;
+    height: 19%;
+    max-width: 36%;
+  }
+
+  .side_left_photo04 {
+    top: 68%;
+    left: 54%;
+    height: 23%;
+    max-width: 42%;
+  }
+
+  .side_left_photo05,
+  .side_left_photo06 {
+    display: none;
+  }
+
+  @media (min-width: 1700px) {
+    &::before {
+      left: 62%;
+    }
+
+    .side_left_photo01 {
+      top: 8%;
+      left: 3%;
+      max-width: 30%;
+    }
+
+    .side_left_photo02 {
+      top: 22%;
+      left: 40%;
+      max-width: 22%;
+    }
+
+    .side_left_photo03 {
+      top: 52%;
+      left: 8%;
+      max-width: 28%;
+    }
+
+    .side_left_photo04 {
+      top: 66%;
+      left: 38%;
+      max-width: 28%;
+    }
+
+    .side_left_photo05 {
+      top: 10%;
+      left: 68%;
+      display: block;
+      height: 22%;
+      max-width: 29%;
+    }
+
+    .side_left_photo06 {
+      top: 50%;
+      left: 70%;
+      display: block;
+      height: 20%;
+      max-width: 27%;
+    }
+  }
+
+  .side_left_btn {
+    position: absolute;
+    right: 40px;
+    bottom: 6%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 144px;
+    height: 144px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background-color: #b6506f;
+    outline: 1px solid #b6506f;
+    outline-offset: 4px;
+    box-shadow: 0 8px 24px #b6506f4d;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.6;
+    letter-spacing: 0.1em;
+    text-align: center;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 900px) {
+      display: none;
+    }
+  }
+
+  @media (max-width: 800px) {
+    display: none;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  side_left done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.side_right {
+  position: fixed;
+  top: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 215px;
+  height: 100vh;
+  padding: 56px 24px 48px;
+
+  .side_right_copy {
+    padding: 20px 14px 20px 12px;
+    border-right: 1px solid #2b2729;
+    background-color: #faf6f0e6;
+    color: #4a4446;
+    font-size: 14px;
+    line-height: 2.2;
+    letter-spacing: 0.3em;
+    writing-mode: vertical-rl;
+  }
+
+  .side_right_nav {
+    width: 100%;
+    padding: 18px 14px;
+    border-radius: 12px;
+    background-color: #faf6f0e6;
+    box-shadow: 0 6px 20px #b6506f1f;
+
+    li {
+      position: relative;
+      margin-top: 10px;
+
+      &:first-child {
+        margin-top: 0;
+      }
+      padding-left: 20px;
+      color: #b6506f;
+      font-size: 13px;
+      font-weight: 700;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 8px;
+        left: 0;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #b6506f;
+      }
+    }
+
+    a:hover {
+      opacity: 0.6;
+    }
+  }
+
+  @media (max-width: 800px) {
+    display: none;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  side_right done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.column {
+  width: 460px;
+  margin: 40px 215px 40px auto;
+  background-color: #faf6f0;
+  box-shadow: 0 12px 48px #b6506f33;
+
+  @media (max-width: 800px) {
+    width: 100%;
+    margin: 0;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  column done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.kv {
+  position: relative;
+  height: calc(100vh - 80px);
+  min-height: 600px;
+  overflow: hidden;
+
+  .kv_slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+  }
+
+  .kv_slide_couple {
+    object-position: 95% center;
+  }
+
+  .kv_badge {
+    position: absolute;
+    left: 24px;
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .kv_days {
+    padding: 14px 8px;
+    border-radius: 6px;
+    background-color: #b6506f;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    writing-mode: vertical-rl;
+  }
+
+  .kv_name {
+    span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background-color: #efc3d0;
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 38px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    span + span {
+      margin-top: -6px;
+    }
+  }
+
+  @media (max-width: 800px) {
+    height: 100vh;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  kv done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.catch {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 36px;
+  padding: 72px 24px 80px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    width: 200px;
+    height: 220px;
+    background: url(../img/parts_seigaiha.svg);
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  }
+
+  .catch_title {
+    position: relative;
+    padding-right: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.14em;
+    writing-mode: vertical-rl;
+
+    span {
+      display: block;
+      margin-left: 12px;
+      padding-left: 12px;
+      border-left: 1px solid #2b2729;
+    }
+
+    span + span {
+      padding-top: 3.5em;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 14px;
+      height: 100%;
+      background: url(../img/parts_ichimatsu.svg);
+    }
+  }
+
+  .catch_sub {
+    margin-top: 120px;
+    color: #6b6567;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    writing-mode: vertical-rl;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  catch done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.intro {
+  padding: 72px 0 80px;
+  overflow: hidden;
+  background-color: #b6506f;
+  color: #fff;
+  text-align: center;
+
+  .intro_title {
+    font-family: "Shippori Mincho B1", serif;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.9;
+    letter-spacing: 0.1em;
+  }
+
+  .intro_text {
+    width: 84%;
+    margin: 32px auto 0;
+    font-size: 15px;
+    line-height: 2.2;
+    text-align: justify;
+  }
+
+  .intro_date {
+    margin: 40px 24px 0;
+    padding: 24px 0;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+  }
+
+  .intro_day {
+    font-family: "Shippori Mincho B1", serif;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: 0;
+
+    small {
+      font-size: 16px;
+    }
+  }
+
+  .intro_year {
+    margin-right: 6px;
+    font-size: 20px;
+  }
+
+  .intro_plan {
+    margin-top: 6px;
+    font-size: 15px;
+    letter-spacing: 0.3em;
+  }
+
+  .intro_slide {
+    margin-top: 56px;
+  }
+
+  .intro_slide_list {
+    display: flex;
+  }
+
+  .intro_slide_item {
+    position: relative;
+    flex-shrink: 0;
+    width: 170px;
+    margin: 24px 14px;
+
+    img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .intro_slide_couple {
+      object-position: 95% center;
+    }
+
+    &:nth-child(even) {
+      margin-top: 64px;
+
+      .intro_slide_cmt {
+        top: auto;
+        bottom: -16px;
+      }
+    }
+  }
+
+  .intro_slide_cmt {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 16px;
+    border-radius: 999px;
+    background-color: #fcedf0;
+    color: #b6506f;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 800px) {
+    .intro_day {
+      font-size: 34px;
+
+      small {
+        font-size: 14px;
+      }
+    }
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  intro done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.plan {
+  padding-top: 72px;
+
+  .plan_item {
+    padding: 24px 0 56px;
+
+    &:nth-child(even) {
+      background-color: #fcedf0;
+    }
+  }
+
+  .plan_img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+
+  .plan_body {
+    width: 84%;
+    margin: 28px auto 0;
+  }
+
+  .plan_day {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-radius: 999px;
+    background-color: #f3d3dd;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+
+    span {
+      padding: 6px 18px;
+      border-radius: 999px;
+      background-color: #b6506f;
+      color: #fff;
+      font-size: 14px;
+    }
+  }
+
+  .plan_route {
+    margin-top: 14px;
+    color: #b6506f;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .plan_text {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 2.1;
+    text-align: justify;
+  }
+
+  .plan_time {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background-color: #fff;
+    font-size: 14px;
+
+    li {
+      display: flex;
+      gap: 14px;
+      padding: 6px 0;
+      border-bottom: 1px dashed #e7c4cf;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    span {
+      flex-shrink: 0;
+      color: #b6506f;
+      font-weight: 700;
+    }
+  }
+
+  .plan_stay {
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  plan done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.gift {
+  padding: 72px 24px 80px;
+
+  .gift_list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .gift_item {
+    padding: 22px 12px 20px;
+    border: 2px solid #b6506f;
+    border-radius: 12px;
+    background-color: #fff;
+    text-align: center;
+  }
+
+  .gift_num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background-color: #efc3d0;
+    color: #b6506f;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .gift_name {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .gift_text {
+    margin-top: 6px;
+    color: #6b6567;
+    font-size: 12px;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  gift done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.detail {
+  padding: 72px 24px 80px;
+  background-color: #fcedf0;
+
+  .detail_list {
+    display: grid;
+    grid-template-columns: 7.5em 1fr;
+    border-top: 1px solid #d9a5b5;
+    font-size: 14px;
+
+    p {
+      padding: 14px 0;
+      border-bottom: 1px solid #d9a5b5;
+    }
+
+    .detail_head {
+      color: #b6506f;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  detail done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.faq {
+  padding: 72px 24px 80px;
+
+  .faq_item {
+    margin-top: 16px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #fff;
+
+    .faq_q {
+      position: relative;
+      padding-left: 34px;
+      font-weight: 700;
+      line-height: 1.6;
+
+      &::before {
+        content: "Q";
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: #b6506f;
+        color: #fff;
+        font-size: 13px;
+      }
+    }
+
+    .faq_a {
+      margin-top: 10px;
+      padding-left: 34px;
+      color: #6b6567;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  faq done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.price {
+  padding: 72px 24px 88px;
+  background: #fcedf0 url(../img/parts_seigaiha.svg);
+
+  .price_box {
+    padding: 32px 24px;
+    border: 2px solid #b6506f;
+    border-radius: 16px;
+    background-color: #fff;
+    text-align: center;
+  }
+
+  .price_label {
+    font-family: "Shippori Mincho B1", serif;
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  .price_main {
+    font-family: "Shippori Mincho B1", serif;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    strong {
+      margin-right: 4px;
+      color: #b6506f;
+      font-size: 46px;
+      letter-spacing: 0;
+    }
+
+    small {
+      font-size: 12px;
+    }
+  }
+
+  .price_note {
+    margin-top: 10px;
+    color: #6b6567;
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .price_form {
+    margin-top: 32px;
+    padding: 32px 24px;
+    border-radius: 16px;
+    background-color: #fff;
+  }
+
+  .price_form_lead {
+    color: #b6506f;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .price_field {
+    display: block;
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 700;
+
+    input,
+    select,
+    textarea {
+      display: block;
+      width: 100%;
+      margin-top: 6px;
+      padding: 10px 12px;
+      border: 1px solid #d9a5b5;
+      border-radius: 8px;
+      background-color: #faf6f0;
+      color: #2b2729;
+      font-family: inherit;
+      font-size: 16px;
+    }
+  }
+
+  .price_btn {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px;
+    border: none;
+    border-radius: 999px;
+    background-color: #b6506f;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  price done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.footer {
+  padding: 40px 24px 48px;
+  background-color: #b6506f;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-align: center;
+
+  .footer_name {
+    font-family: "Shippori Mincho B1", serif;
+    font-size: 20px;
+    font-weight: 800;
+  }
+
+  small {
+    display: block;
+    margin-top: 20px;
+    font-size: 11px;
+  }
+
+  @media (max-width: 800px) {
+    padding-bottom: 104px;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  footer done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.sp_btn {
+  display: none;
+
+  @media (max-width: 800px) {
+    position: fixed;
+    left: 50%;
+    bottom: 16px;
+    z-index: 10;
+    display: block;
+    transform: translateX(-50%);
+    padding: 12px 40px;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    background-color: #b6506f;
+    box-shadow: 0 4px 12px #00000033;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    white-space: nowrap;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  sp_btn done
+   ーーーーーーーーーーーーーーーーーーーー */

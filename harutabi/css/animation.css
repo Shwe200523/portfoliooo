@@ -1,0 +1,208 @@
+html {
+  scroll-behavior: smooth;
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  scroll done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.4s ease, transform 1.4s ease;
+
+  &.is_show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  fade done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.kv {
+  .kv_slide {
+    animation: kvSlide 18s ease infinite;
+
+    &:nth-child(2) {
+      animation-delay: 6s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 12s;
+    }
+  }
+
+  .kv_badge {
+    animation: fadeUp 2.4s ease 0.6s both;
+  }
+}
+
+@keyframes kvSlide {
+  0% {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+
+  6% {
+    opacity: 1;
+  }
+
+  33% {
+    opacity: 1;
+  }
+
+  42% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  kv done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.intro {
+  .intro_slide_list {
+    animation: introSlide 50s linear infinite;
+  }
+}
+
+@keyframes introSlide {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-1188px);
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  intro done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.side_left {
+  img {
+    animation: fadeUp 2.4s ease 1.6s backwards;
+  }
+
+  .side_left_photo02 {
+    animation-delay: 2.2s;
+  }
+
+  .side_left_photo03 {
+    animation-delay: 2.8s;
+  }
+
+  .side_left_photo04 {
+    animation-delay: 3.4s;
+  }
+
+  .side_left_photo05 {
+    animation-delay: 4s;
+  }
+
+  .side_left_photo06 {
+    animation-delay: 4.6s;
+  }
+
+  .side_left_btn {
+    animation: fadeUp 2.4s ease 1.6s backwards;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  side_left done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+.side_left {
+  .side_left_btn {
+    transition: transform 0.8s ease;
+  }
+}
+
+.side_right {
+  .side_right_nav a {
+    transition: opacity 0.6s ease;
+  }
+}
+
+.price {
+  .price_btn {
+    transition: opacity 0.6s ease;
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  hover done
+   ーーーーーーーーーーーーーーーーーーーー */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade {
+    opacity: 1;
+    transform: none;
+  }
+
+  .kv {
+    .kv_slide {
+      animation: none;
+
+      &:first-child {
+        opacity: 1;
+      }
+    }
+
+    .kv_badge {
+      animation: none;
+    }
+  }
+
+  .intro {
+    .intro_slide_list {
+      animation: none;
+    }
+  }
+
+  .side_left {
+    img {
+      animation: none;
+    }
+
+    .side_left_btn {
+      transition: none;
+      animation: none;
+    }
+  }
+
+  .side_right {
+    .side_right_nav a {
+      transition: none;
+    }
+  }
+
+  .price {
+    .price_btn {
+      transition: none;
+    }
+  }
+}
+/* ーーーーーーーーーーーーーーーーーーーー
+                  reduce done
+   ーーーーーーーーーーーーーーーーーーーー */

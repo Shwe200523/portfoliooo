@@ -21,6 +21,7 @@
 | 制作物 | フォルダ |
 |---|---|
 | Mel Coffee Roasters（卒進・チーム制作） | `sotsushin2/` |
+| 春旅 金沢ふたり旅プラン（ランディングページ） | `harutabi/` |
 | 景 KESHIKI 金継ぎ教室 | `kintsugi/` |
 | ETA-RING（結婚指輪ブランドサイト） | `結婚/wedding/` |
 | .SELECT（ECサイト・チーム制作） | `ec site/Group01/` |
